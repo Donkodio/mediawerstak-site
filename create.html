@@ -42,7 +42,7 @@ a.btn:active{transform:translateY(1px)}
   <h1>Создать публикацию</h1>
   <p class="sub">Открой Медиаверстак, выбери готовый шаблон и заполни пару полей — я сделаю ролик
      и пришлю на одобрение в Telegram.</p>
-  <a class="btn" id="open" href="https://create.zbsprice.shop/" rel="noopener">Открыть Медиаверстак</a>
+  <a class="btn" id="open" href="https://studio.mediawerstak.com/" rel="noopener">Открыть Медиаверстак</a>
   <ul class="list">
     <li>Сторитайм · хорошие новости · инсайт</li>
     <li>Карусель с подписями, озвучкой или музыкой</li>
@@ -58,7 +58,7 @@ a.btn:active{transform:translateY(1px)}
   var btn = document.getElementById('open');
   var state = document.getElementById('state');
   // Проверяем, что панель жива; если нет — подсказываем, что делать
-  var url = 'https://create.zbsprice.shop/';
+  var url = 'https://studio.mediawerstak.com/';
   fetch(url, {method:'HEAD', mode:'cors'}).then(function(r){
     state.textContent = r.ok ? 'Панель на связи' : 'Панель не отвечает — напишите в Telegram';
   }).catch(function(){
