@@ -32,9 +32,22 @@ a.btn:active{transform:translateY(1px)}
 .state{margin-top:16px;font-size:13px;color:var(--muted);text-align:center}
 .back{display:inline-block;margin-top:18px;color:var(--muted);text-decoration:none;font-size:14px}
 </style>
+<link rel="stylesheet" href="assets/site-shell.css?v=20261128">
+<script defer src="assets/site-shell.js?v=20261128"></script>
 </head>
-<body>
-<div class="card">
+<body class="mw-shell-create">
+<a class="mw-skip-link" href="#main-content">К содержанию</a>
+<header class="mw-header">
+  <div class="mw-header__inner">
+    <a class="mw-brand" href="index.html" aria-label="MediaWerstak — на главную"><img src="assets/logo_small.png" width="40" height="40" alt=""><span>Media<span class="mw-brand__accent">Werstak</span></span></a>
+    <button class="mw-menu-toggle" type="button" aria-expanded="false" aria-controls="mw-primary-nav">Меню</button>
+    <nav class="mw-nav" id="mw-primary-nav" aria-label="Основная навигация">
+      <div class="mw-nav__links"><a href="index.html#product">Продукт</a><a href="index.html#solutions">Решения</a><a href="examples.html">Примеры</a><a href="download.html">Установка</a></div>
+      <div class="mw-nav__actions"><a href="contact.html">Обсудить запуск</a><a class="mw-nav__login" href="https://app.mediawerstak.com/">Войти</a></div>
+    </nav>
+  </div>
+</header>
+<div class="card" id="main-content" tabindex="-1">
   <div class="logo">
     <img src="assets/logo_small.png" width="46" height="46" alt="MediaWerstak">
     <div class="brand">Media<span>Werstak</span></div>

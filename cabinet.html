@@ -196,29 +196,24 @@ border-left:3px solid #68D8BC;border-radius:12px;padding:18px;color:var(--muted)
 </style>
 
 <link rel="stylesheet" href="assets/social-cards.css?v=20261029"><style>.note{color:var(--muted);font-size:14px;line-height:1.6;max-width:850px}.sc-info{padding:24px;border:1px solid #ffffff18;border-radius:20px;background:#ffffff04}.sc-info h3{margin-top:0}.sc-info p{color:var(--muted);font-size:14px;line-height:1.65}</style><script defer src="assets/social-cards.js?v=20261029"></script>
+<link rel="stylesheet" href="assets/site-shell.css?v=20261128">
+<script defer src="assets/site-shell.js?v=20261128"></script>
 </head>
 <body>
-<header><div class="wrap nav">
-<a href="index.html" style="display:flex;align-items:center;gap:12px">
-<img src="assets/logo_small.png" width="46" height="46" alt="MediaWerstak">
-<span class="brandname">Media<span>Werstak</span></span></a>
-<nav class="links">
-<a href="agent.html">Агент</a>
-<a href="catalog.html">Каталог</a>
-<a href="index.html#plans">Варианты</a>
-<a href="cabinet.html">Кабинет</a>
-<a href="panel.html">Дашборд</a>
-<a href="features.html">Возможности</a>
-<a href="help.html">Инструкция</a>
-<a href="index.html#topics">Пример работы</a>
-<a href="index.html#how">Как это работает</a>
-<a href="about.html">О проекте</a>
-<a href="contact.html">Контакты</a>
-<a href="https://studio.mediawerstak.com/" target="_blank" rel="noopener" style="background:#e2be6a;color:#0b0c10;font-weight:700;padding:9px 16px;border-radius:999px;text-decoration:none;white-space:nowrap">Создать публикацию</a>
-</nav></div></header>
+<a class="mw-skip-link" href="#main-content">К содержанию</a>
+<header class="mw-header">
+  <div class="mw-header__inner">
+    <a class="mw-brand" href="index.html" aria-label="MediaWerstak — на главную"><img src="assets/logo_small.png" width="40" height="40" alt=""><span>Media<span class="mw-brand__accent">Werstak</span></span></a>
+    <button class="mw-menu-toggle" type="button" aria-expanded="false" aria-controls="mw-primary-nav">Меню</button>
+    <nav class="mw-nav" id="mw-primary-nav" aria-label="Основная навигация">
+      <div class="mw-nav__links"><a href="index.html#product">Продукт</a><a href="index.html#solutions">Решения</a><a href="examples.html">Примеры</a><a href="download.html">Установка</a></div>
+      <div class="mw-nav__actions"><a href="contact.html">Обсудить запуск</a><a class="mw-nav__login" href="https://app.mediawerstak.com/">Войти</a></div>
+    </nav>
+  </div>
+</header>
 
 
-<section style="padding-top:40px"><div class="wrap">
+<section style="padding-top:40px" id="main-content" tabindex="-1"><div class="wrap">
 <div class="num">ЛИЧНЫЙ КАБИНЕТ</div>
 <h2>Ваш контент — в каждой соцсети</h2>
 <p class="lead">Аккаунты, реальные снимки из приложений и ссылки на публикации.

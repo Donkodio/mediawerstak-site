@@ -1,0 +1,161 @@
+:root {
+  --mw-shell-bg: #0b101b;
+  --mw-shell-text: #f6f3eb;
+  --mw-shell-muted: #b8b3a8;
+  --mw-shell-gold: #f5ca78;
+  --mw-shell-mint: #77ddbd;
+  --mw-shell-line: rgba(232, 221, 201, 0.18);
+}
+
+.mw-skip-link {
+  position: fixed;
+  top: 10px;
+  left: 12px;
+  z-index: 10000;
+  padding: 10px 14px;
+  border-radius: 9px;
+  background: var(--mw-shell-text);
+  color: var(--mw-shell-bg);
+  font: 700 14px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  text-decoration: none;
+  transform: translateY(-180%);
+  transition: transform 160ms ease;
+}
+
+.mw-skip-link:focus { transform: translateY(0); }
+
+.mw-header {
+  display: block;
+  padding: 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  border-bottom: 1px solid var(--mw-shell-line);
+  background: rgba(11, 16, 27, 0.94);
+  color: var(--mw-shell-text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+}
+
+.mw-header *, .mw-header *::before, .mw-header *::after { box-sizing: border-box; }
+
+.mw-header__inner {
+  width: min(100% - 40px, 1200px);
+  min-height: 74px;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.mw-brand {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 10px;
+  color: var(--mw-shell-text);
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.mw-brand img { width: 40px; height: 40px; border-radius: 10px; object-fit: cover; }
+.mw-brand__accent { color: var(--mw-shell-gold); }
+
+.mw-menu-toggle {
+  display: none;
+  margin-left: auto;
+  min-height: 42px;
+  padding: 9px 13px;
+  border: 1px solid var(--mw-shell-line);
+  border-radius: 10px;
+  background: transparent;
+  color: var(--mw-shell-text);
+  font: 700 14px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+
+.mw-nav {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+}
+
+.mw-nav__links, .mw-nav__actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.mw-nav a {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 11px;
+  border-radius: 10px;
+  color: var(--mw-shell-muted);
+  font-size: 14px;
+  font-weight: 650;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease;
+}
+
+.mw-nav a:hover, .mw-nav a[aria-current="page"] {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--mw-shell-text);
+}
+
+.mw-nav .mw-nav__login {
+  margin-left: 5px;
+  padding-inline: 18px;
+  border: 1px solid var(--mw-shell-gold);
+  background: var(--mw-shell-gold);
+  color: var(--mw-shell-bg);
+}
+
+.mw-nav .mw-nav__login:hover { background: #ffda91; color: var(--mw-shell-bg); }
+
+.mw-header a:focus-visible, .mw-menu-toggle:focus-visible, .mw-skip-link:focus-visible {
+  outline: 3px solid var(--mw-shell-mint);
+  outline-offset: 3px;
+}
+
+#main-content:focus { outline: none; }
+
+.mw-shell-create {
+  display: block;
+  padding: 0;
+}
+
+.mw-shell-create > .card { margin: 48px auto; }
+
+@media (max-width: 900px) {
+  .mw-header__inner { min-height: 68px; width: min(100% - 28px, 1200px); flex-wrap: wrap; gap: 0; }
+  .mw-menu-toggle { display: inline-flex; align-items: center; justify-content: center; }
+  .mw-nav {
+    display: none;
+    flex: 0 0 100%;
+    padding: 10px 0 16px;
+    border-top: 1px solid var(--mw-shell-line);
+  }
+  .mw-header.mw-header--open .mw-nav { display: block; }
+  .mw-nav__links, .mw-nav__actions { display: grid; grid-template-columns: 1fr; gap: 3px; }
+  .mw-nav__actions { margin-top: 5px; padding-top: 8px; border-top: 1px solid var(--mw-shell-line); }
+  .mw-nav a { justify-content: flex-start; width: 100%; min-height: 44px; padding-inline: 12px; white-space: normal; }
+  .mw-nav .mw-nav__login { margin: 5px 0 0; justify-content: center; }
+  .mw-shell-create > .card { margin: 28px auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mw-skip-link, .mw-nav a { transition: none; }
+}

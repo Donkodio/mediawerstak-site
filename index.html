@@ -1,366 +1,138 @@
 <!doctype html>
-<html lang="ru">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MediaWerstak — CONTENT FACTORY</title>
-<meta name="description" content="Модульная студия контента: проекты, производство и публикация. Not your feed · Не ваша лента.">
-<link rel="canonical" href="https://mediawerstak.com/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="MediaWerstak">
-<meta property="og:title" content="MediaWerstak — CONTENT FACTORY">
-<meta property="og:description" content="Модульная студия контента: проекты, производство и публикация. Not your feed · Не ваша лента.">
-<meta property="og:image" content="https://mediawerstak.com/assets/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="MediaWerstak — контент-завод">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://mediawerstak.com/assets/og.png">
-<meta name="theme-color" content="#0B101B">
-<link rel="icon" href="https://mediawerstak.com/favicon.ico" sizes="any">
-<link rel="icon" href="https://mediawerstak.com/assets/favicon-48.png" sizes="48x48" type="image/png">
-<link rel="icon" href="https://mediawerstak.com/assets/favicon-96.png" sizes="96x96" type="image/png">
-<link rel="icon" href="https://mediawerstak.com/assets/favicon-144.png" sizes="144x144" type="image/png">
-<link rel="icon" href="https://mediawerstak.com/assets/favicon-192.png" sizes="192x192" type="image/png">
-<link rel="icon" href="https://mediawerstak.com/assets/favicon-512.png" sizes="512x512" type="image/png">
-<link rel="apple-touch-icon" sizes="180x180" href="https://mediawerstak.com/assets/apple-touch-icon-180.png">
-<link rel="manifest" href="https://mediawerstak.com/site.webmanifest">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[
-{"@type":"Organization","@id":"https://mediawerstak.com/#org","name":"MediaWerstak","alternateName":"MediaWerstak Content Factory",
-"url":"https://mediawerstak.com/","logo":{"@type":"ImageObject","url":"https://mediawerstak.com/assets/favicon-512.png","width":512,"height":512},
-"image":"https://mediawerstak.com/assets/og.png","slogan":"Not your feed · Не ваша лента",
-"description":"Контент-завод: агент, который ведёт соцсети под ключ — контент, публикации, аналитика."},
-{"@type":"WebSite","@id":"https://mediawerstak.com/#site","url":"https://mediawerstak.com/","name":"MediaWerstak",
-"inLanguage":"ru","publisher":{"@id":"https://mediawerstak.com/#org"}}
-]}
-</script>
-<style>
-:root{--bg:#0B101B;--bg2:#0E1522;--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.10);
---text:#F3F5F9;--muted:#A9B4C6;--gold:#FFD98A;--gold2:#E9A24B;--mint:#68D8BC}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);
-font:400 17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Arial,sans-serif;
--webkit-font-smoothing:antialiased}
-body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
-background:radial-gradient(900px 600px at 12% -10%,rgba(233,162,75,.16),transparent 60%),
-radial-gradient(800px 600px at 92% 8%,rgba(104,216,188,.12),transparent 60%),
-radial-gradient(700px 500px at 50% 110%,rgba(143,201,255,.10),transparent 60%)}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1120px,92vw);margin:0 auto}
-header{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);
-background:rgba(11,16,27,.72);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;gap:14px;padding:14px 0}
-.nav img{width:46px;height:46px;border-radius:11px;box-shadow:0 6px 20px rgba(0,0,0,.45)}
-.brandname{font-weight:700;letter-spacing:.14em;font-size:15px;text-transform:uppercase}
-.brandname span{color:var(--gold)}
-.nav .links{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-end;
-font-size:14px;color:var(--muted)}
-.nav .links a:hover{color:var(--text)}
-@media(max-width:760px){.nav{flex-wrap:wrap}.nav .links{margin-left:0;width:100%;gap:14px;
-font-size:13px;padding-top:8px;justify-content:flex-start}}
-.hero{padding:52px 0 26px;text-align:center}
-.hero .logo{width:124px;height:124px;border-radius:30px;margin:0 auto 22px;display:block;
-box-shadow:0 30px 80px rgba(233,162,75,.28);animation:rise .9s ease both}
-h1{font-size:clamp(34px,6vw,64px);line-height:1.05;margin:0 0 14px;letter-spacing:-.02em}
-h1 em{font-style:normal;background:linear-gradient(92deg,var(--gold),var(--gold2) 55%,var(--mint));
--webkit-background-clip:text;background-clip:text;color:transparent}
-.tagline{color:var(--muted);font-size:clamp(15px,2.2vw,20px);margin:0 auto;max-width:640px}
-.pill{display:inline-block;margin-bottom:18px;padding:7px 14px;border:1px solid var(--line);
-border-radius:999px;font-size:12px;letter-spacing:.22em;color:var(--gold);text-transform:uppercase}
-.actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px}
-.btn{padding:14px 24px;border-radius:14px;font-weight:600;font-size:15px;border:1px solid var(--line);
-transition:transform .18s ease,border-color .18s ease}
-.btn:hover{transform:translateY(-2px);border-color:rgba(255,217,138,.55)}
-.btn.main{background:linear-gradient(92deg,var(--gold),var(--gold2));color:#16120A;border:0;
-box-shadow:0 16px 40px rgba(233,162,75,.28)}
-section{padding:44px 0}
-h2{font-size:clamp(24px,3.4vw,36px);margin:0 0 10px;letter-spacing:-.01em}
-.lead{color:var(--muted);margin:0 0 30px;max-width:720px}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(258px,1fr))}
-.card{position:relative;padding:22px;border:1px solid var(--line);border-radius:20px;
-background:var(--card);transition:transform .2s ease,border-color .2s ease,background .2s ease;overflow:hidden}
-.card:hover{transform:translateY(-4px);border-color:rgba(255,217,138,.4);background:rgba(255,255,255,.07)}
-.card .num{font-size:12px;letter-spacing:.2em;color:var(--muted)}
-.card h3{margin:10px 0 8px;font-size:20px}
-.card p{margin:0;color:var(--muted);font-size:15px}
-.card .bar{position:absolute;left:0;top:0;height:3px;width:100%;opacity:.85}
-.socials{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
-.social{display:flex;align-items:center;justify-content:space-between;padding:15px 18px;
-border:1px solid var(--line);border-radius:14px;background:var(--card);font-size:15px}
-.social .st{font-size:12px;color:var(--muted);letter-spacing:.08em}
-.social.on .st{color:var(--mint)}
-.social.off{opacity:.55}
-.steps{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));counter-reset:s}
-.step{padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
-.step:before{counter-increment:s;content:"0" counter(s);display:block;font-size:12px;
-letter-spacing:.2em;color:var(--gold);margin-bottom:10px}
-.step h4{margin:0 0 8px;font-size:17px}.step p{margin:0;color:var(--muted);font-size:15px}
-ul.clean{list-style:none;padding:0;margin:0}
-ul.clean li{padding:11px 0;border-bottom:1px dashed rgba(255,255,255,.10);color:var(--muted)}
-ul.clean li:last-child{border:0}
-ul.clean li b{color:var(--text);font-weight:600}
-.topic-hero{padding:64px 0 20px}
-.topic-hero .crumb{font-size:13px;color:var(--muted);letter-spacing:.06em;margin-bottom:18px}
-.topic-hero h1{font-size:clamp(30px,5vw,52px)}
-.two{display:grid;gap:28px;grid-template-columns:1.25fr .75fr;align-items:start}
-@media(max-width:860px){.two{grid-template-columns:1fr}}
-.panel{padding:24px;border:1px solid var(--line);border-radius:20px;background:var(--card)}
-.panel h4{margin:0 0 14px;font-size:15px;letter-spacing:.16em;color:var(--gold);text-transform:uppercase}
-.soon{display:inline-block;padding:5px 11px;border-radius:999px;border:1px solid var(--line);
-font-size:12px;color:var(--muted)}
-footer{padding:44px 0 60px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
-.foot{display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-content:space-between}
-.foot .mw{width:54px;height:54px;border-radius:14px}
-.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
-.reveal.in{opacity:1;transform:none}
-.ctabox{margin-top:6px;padding:30px;border-radius:24px;border:1px solid rgba(255,217,138,.35);
-background:linear-gradient(160deg,rgba(233,162,75,.15),rgba(104,216,188,.07) 62%,rgba(255,255,255,.03))}
-.ctabox h2{margin-bottom:10px}
-.apply{margin:18px 0 0;padding:16px 18px;border-radius:14px;border:1px dashed rgba(255,255,255,.20);
-background:rgba(0,0,0,.25);color:var(--muted);white-space:pre-wrap;
-font:400 14px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-.copybtn{margin-top:12px;cursor:pointer;padding:11px 20px;border-radius:12px;border:1px solid var(--line);
-background:transparent;color:var(--text);font-family:inherit;font-size:14px;font-weight:600;
-transition:border-color .18s ease}
-.copybtn:hover{border-color:rgba(255,217,138,.55)}
-.note{color:var(--muted);font-size:13px;margin:14px 0 0}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0;padding:0;list-style:none}
-.chips li{padding:9px 14px;border:1px solid var(--line);border-radius:999px;font-size:14px;color:var(--muted)}
-.chips li b{color:var(--text);font-weight:600}
-.legal{padding:24px 28px;border:1px solid var(--line);border-radius:20px;background:var(--card);
-margin-bottom:18px}
-.legal h3{margin:0 0 10px;font-size:21px}
-.legal h4{margin:20px 0 8px;font-size:14px;letter-spacing:.12em;color:var(--gold);text-transform:uppercase}
-.legal p{margin:0 0 12px;color:var(--muted)}
-.legal ul{margin:0 0 12px;padding-left:20px;color:var(--muted)}
-.legal li{margin-bottom:8px}
-.legal li b{color:var(--text)}
-.anchors{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0 0 26px;list-style:none}
-.anchors a{padding:9px 14px;border:1px solid var(--line);border-radius:999px;font-size:14px;
-color:var(--muted)}
-.anchors a:hover{border-color:rgba(255,217,138,.55);color:var(--text)}
-.kv{margin:0;padding:0;list-style:none}
-.kv li{display:flex;justify-content:space-between;gap:14px;padding:11px 0;font-size:15px;
-border-bottom:1px dashed rgba(255,255,255,.10);color:var(--muted)}
-.kv li:last-child{border:0}
-.kv li b{color:var(--text);font-weight:600}
-.faq{padding:18px 22px;border:1px solid var(--line);border-radius:18px;background:var(--card);
-margin-bottom:12px}
-.faq summary{cursor:pointer;font-weight:600;font-size:16px;list-style:none}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary:after{content:"+";float:right;color:var(--gold);font-weight:400}
-.faq[open] summary:after{content:"–"}
-.faq p{margin:12px 0 0;color:var(--muted);font-size:15px}
-.err{padding:76px 0 26px;text-align:center}
-.err .code{font-size:clamp(84px,18vw,164px);font-weight:700;line-height:1;letter-spacing:-.04em;
-background:linear-gradient(92deg,var(--gold),var(--gold2) 55%,var(--mint));
--webkit-background-clip:text;background-clip:text;color:transparent}
-.footline{margin-top:22px;display:flex;gap:16px;flex-wrap:wrap;font-size:13px}
-.footline a:hover{color:var(--text)}
-@keyframes rise{from{opacity:0;transform:translateY(18px) scale(.96)}to{opacity:1;transform:none}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}
-.reveal{opacity:1;transform:none}}
-</style><link rel="stylesheet" href="assets/product.css?v=public-product-2">
-</head>
-<body>
-<header><div class="wrap nav">
-<a href="index.html" style="display:flex;align-items:center;gap:12px">
-<img src="assets/logo_small.png" width="46" height="46" alt="MediaWerstak">
-<span class="brandname">Media<span>Werstak</span></span></a>
-<nav class="links">
-<a href="agent.html">Агент</a>
-<a href="catalog.html">Каталог</a>
-<a href="examples.html">Примеры</a>
-<a href="index.html#plans">Варианты</a>
-<a href="cabinet.html">Кабинет</a>
-<a href="panel.html">Дашборд</a>
-<a href="features.html">Возможности</a>
-<a href="help.html">Инструкция</a>
-<a href="index.html#topics">Пример работы</a>
-<a href="index.html#how">Как это работает</a>
-<a href="about.html">О проекте</a>
-<a href="contact.html">Контакты</a>
-<a href="create.html" style="background:#e2be6a;color:#0b0c10;font-weight:700;padding:9px 16px;border-radius:999px;text-decoration:none;white-space:nowrap">Создать публикацию</a>
-</nav></div></header>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MediaWerstak — ваш контент. Весь процесс. Один верстак.</title><meta name="description" content="Студия контента MediaWerstak: идеи, материалы, видео, карусели и подготовка публикаций. Работа в кабинете или на своём компьютере."><link rel="canonical" href="https://mediawerstak.com/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="MediaWerstak"><meta property="og:title" content="MediaWerstak — ваш контент. Весь процесс. Один верстак."><meta property="og:description" content="Студия контента MediaWerstak: идеи, материалы, видео, карусели и подготовка публикаций. Работа в кабинете или на своём компьютере."><meta property="og:url" content="https://mediawerstak.com/"><meta property="og:image" content="https://mediawerstak.com/assets/og.png"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0b101b">
+<link rel="icon" href="favicon.ico"><link rel="apple-touch-icon" href="assets/apple-touch-icon-180.png"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="assets/landing.css?v=20261128"><link rel="stylesheet" href="assets/discovery.css?v=20261128"><link rel="stylesheet" href="assets/infographic.css?v=20261128"><link rel="stylesheet" href="assets/site-shell.css?v=20261128">
+<script defer src="assets/site-shell.js?v=20261128"></script><script defer src="assets/landing.js?v=20261128"></script><script defer src="assets/discovery.js?v=20261128"></script><script defer src="assets/infographic.js?v=20261128"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"MediaWerstak","url":"https://mediawerstak.com/","inLanguage":"ru"}</script>
+</head><body class="home"><a class="mw-skip-link" href="#main-content">К содержанию</a>
+<header class="mw-header"><div class="mw-header__inner">
+<a class="mw-brand" href="index.html" aria-label="MediaWerstak — на главную"><img src="assets/logo_small.png" width="40" height="40" alt=""><span>Media<span class="mw-brand__accent">Werstak</span></span></a>
+<button class="mw-menu-toggle" type="button" aria-expanded="false" aria-controls="mw-primary-nav">Меню</button>
+<nav class="mw-nav" id="mw-primary-nav" aria-label="Основная навигация"><div class="mw-nav__links"><a href="index.html#product">Продукт</a><a href="index.html#solutions">Решения</a><a href="examples.html">Примеры</a><a href="download.html">Установка</a></div><div class="mw-nav__actions"><a href="contact.html">Обсудить запуск</a><a class="mw-nav__login" href="https://app.mediawerstak.com/">Войти</a></div></nav>
+</div></header><main id="main-content" tabindex="-1">
+<div class="container"><section class="hero" aria-labelledby="hero-title"><div class="hero-copy">
+<div class="eyebrow">Студия контента · MediaWerstak</div>
+<h1 id="hero-title"><span>Ваш контент.</span><span>Весь процесс.</span><span><em>Один верстак.</em></span></h1>
+<p>Находите тренды и перспективные ниши. Создавайте свои видео, рекламные креативы и выпуски — от первой идеи до готового материала.</p>
+<div class="actions"><a class="button primary" href="#product"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 4 12 8-12 8Z"/></svg>Посмотреть, как работает</a><a class="button" href="contact.html">Обсудить запуск</a></div>
+<div class="hero-note"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>В браузере или на своём компьютере</div></div>
+<div class="hero-visual"><div class="workbench"><div class="wb-top"><strong>WERSTAK</strong><span>Предел воображения</span><span class="wb-dots" aria-hidden="true"><i></i><i></i><i></i></span></div>
+<div class="wb-body"><div class="wb-sidebar" aria-hidden="true"><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v11H3Z"/></svg>Проект</span><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8" cy="8" r="2"/><path d="m3 18 6-6 4 4 3-3 5 5"/></svg>Материалы</span><span class="active"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v5m8-5v5m-6 4 5 3-5 3Z"/></svg>Монтаж</span><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-4 0h8"/></svg>Озвучка</span><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m21 3-7 19-4-8-8-4Z M10 14 21 3"/></svg>Выпуск</span></div>
+<div class="wb-editor"><div class="wb-editor-head"><strong>Из идеи — в собственный мир</strong><span>Видео · 16:9</span></div><div class="wb-screen"><video id="hero-video" src="assets/product/intro.mp4" poster="assets/product/story-cinema.webp" playsinline preload="none" aria-label="Презентация MediaWerstak с новыми визуалами и озвучкой"><track kind="captions" src="assets/product/intro-ru.vtt" srclang="ru" label="Русские субтитры"></video><div class="wb-screen-caption" aria-hidden="true">Всё начинается с идеи.</div><button class="play-demo" data-play-demo type="button" aria-label="Посмотреть презентацию со звуком"><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 4 12 8-12 8Z"/></svg></span></button></div>
+<div class="wb-film" aria-hidden="true"><img src="assets/product/story-cinema.webp" alt="" width="160" height="90"><img src="assets/product/trend-city.webp" alt="" width="160" height="90"><img src="assets/product/product-design.webp" alt="" width="160" height="90"><img src="assets/product/story-cinema.webp" alt="" width="160" height="90"></div><div class="waveform" aria-hidden="true"></div></div></div></div><p class="preview-caption">Новый визуальный концепт · презентация с озвучкой, 30 секунд</p></div></section>
+<div class="capability-strip" aria-label="Основные задачи"><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>Поиск трендов</span><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v5m8-5v5m-6 4 5 3-5 3Z"/></svg>Монтаж</span><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 10 6-10 6L2 8Zm-9 11 9 6 9-6M3 18l9 5 9-5"/></svg>Карусели и фото</span><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-4 0h8"/></svg>Голос и звук</span><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m21 3-7 19-4-8-8-4Z M10 14 21 3"/></svg>Выпуск</span></div></div>
 
+<section class="ds-section" id="discovery" aria-labelledby="ds-title">
+  <div class="ds-shell">
+    <header class="ds-heading">
+      <div class="ds-heading-copy">
+        <p class="ds-eyebrow">ХАНТЕР · РАЗВЕДКА КОНТЕНТА</p>
+        <h2 id="ds-title">Сначала найдите то, что цепляет.</h2>
+        <p class="ds-lead">Находите трендовые ролики, исследуйте растущие ниши и рекламные креативы. Разберите подачу и создайте свой сценарий в WERSTAK.</p>
+      </div>
+      <div class="ds-principle" aria-label="Принцип работы">
+        <span>Сигнал</span><i aria-hidden="true"></i><span>Разбор</span><i aria-hidden="true"></i><span>Свой ролик</span>
+      </div>
+    </header>
 
-<div class="wrap hero">
-<span class="pill">CONTENT FACTORY</span>
-<img class="logo" src="assets/logo.png" alt="MediaWerstak">
-<h1>Контент-завод:<br><em>от идеи до публикации</em></h1>
-<p class="tagline">Модульная студия для ваших тем, материалов, аккаунтов и телефонов. Управляйте производством из одного кабинета и подключайте нужные возможности по мере задачи.</p>
-<div class="actions">
-<a class="btn main" href="https://app.mediawerstak.com/#overview">Открыть рабочий кабинет</a>
-<a class="btn" href="features.html">Все возможности</a>
-<a class="btn" href="help.html">Инструкция</a>
-<a class="btn" href="#topics">Пример работы</a>
-</div></div>
+    <div class="ds-workbench" data-ds-root>
+      <div class="ds-workbench-top">
+        <div class="ds-tabs" role="tablist" aria-label="Режим разведки">
+          <button class="ds-tab is-active" id="ds-tab-videos" type="button" role="tab" aria-selected="true" aria-controls="ds-results" data-ds-tab="videos">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5.5v13l10-6.5z"/></svg>Трендовые видео
+          </button>
+          <button class="ds-tab" id="ds-tab-niches" type="button" role="tab" aria-selected="false" aria-controls="ds-results" tabindex="-1" data-ds-tab="niches">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 17.5 9 12l3.4 3.4L20 7.5M15 7.5h5v5"/></svg>Ниши
+          </button>
+          <button class="ds-tab" id="ds-tab-goods" type="button" role="tab" aria-selected="false" aria-controls="ds-results" tabindex="-1" data-ds-tab="goods">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 8 7-4 7 4v8l-7 4-7-4zM5 8l7 4 7-4m-7 4v8"/></svg>Товарка
+          </button>
+        </div>
+        <div class="ds-demo-note"><span aria-hidden="true"></span>Демонстрация · условные показатели</div>
+      </div>
 
-<section id="workspace-preview"><div class="wrap product-intro">
-<div><span class="pill">УПРАВЛЕНИЕ КОНТЕНТ-ЗАВОДОМ</span><h2>Одна тема. Весь путь выпуска.</h2>
-<p class="lead">Проекты и правила, источники, студия, аккаунты, телефоны и результат — в одном кабинете. Подробный обзор показывает доступные сценарии и следующие этапы развития.</p>
-<div class="product-actions"><a class="btn main" href="features.html#preview">Посмотреть превью</a><a class="btn" href="features.html#modules">Все возможности</a><a class="btn" href="help.html">Инструкция</a></div></div>
-<div class="product-mini" aria-label="Пример устройства кабинета"><div class="product-window-title">MW · Контент-студия <span>пример интерфейса</span></div><h3>Мои проекты</h3>
-<div class="product-demo-row"><b>Новости и факты</b><span>Источники → Выпуск → Площадки</span></div><div class="product-demo-row"><b>Экспертный блог</b><span>Паспорт → Исходники → Монтаж</span></div><div class="product-demo-row"><b>Музыкальный проект</b><span>Идеи → Треки → Продвижение</span></div>
-<p class="note">Иллюстрация структуры. Рабочие данные доступны после входа.</p></div></div></section>
-<section id="service"><div class="wrap">
-<h2>Модули для полного цикла контента</h2>
-<p class="lead">Начните с проектов, правил и исходников. Создание контента, аккаунты, генераторы и телефоны разделены по задачам. Доступность каждого сценария указана в обзоре возможностей.</p>
-<div class="grid">
-<div class="card reveal"><div class="bar" style="background:#FFD98A"></div>
-<div class="num">01</div><h3>Ваш аккаунт — ваша система</h3>
-<p>Отдельные темы, обсуждения, правила, материалы и история. Развёртывание под самостоятельную установку развивается отдельным модулем.</p></div>
-<div class="card reveal"><div class="bar" style="background:#8FC9FF"></div>
-<div class="num">02</div><h3>Свои нейросети</h3>
-<p>Контексты генерации разделены по темам. Адаптеры API, MCP и браузерных сервисов, свои ключи и лимиты — следующие этапы.</p></div>
-<div class="card reveal"><div class="bar" style="background:#68D8BC"></div>
-<div class="num">03</div><h3>Аккаунты и устройства</h3>
-<p>Карточки аккаунтов связаны с темами и телефонами. Вход, управление и публикация идут через нативные приложения Android.</p></div>
-<div class="card reveal"><div class="bar" style="background:#C7B7FF"></div>
-<div class="num">04</div><h3>Свои площадки</h3>
-<p>Форматы и пакеты под выбранную сеть. Финальная отправка и расписание подключаются и проверяются для каждой площадки отдельно.</p></div>
-<div class="card reveal"><div class="bar" style="background:#FFB98A"></div>
-<div class="num">05</div><h3>Производство контента</h3>
-<p>Черновики, исходники и локальная обработка файлов. Генерация каруселей, озвучка и сложные монтажные рецепты подключаются поэтапно.</p></div>
-<div class="card reveal"><div class="bar" style="background:#FFC2D1"></div>
-<div class="num">06</div><h3>Планировщик и журнал</h3>
-<p>Календарь, версии, очередь и история действий. Сверка неизвестного результата защищает от слепого повтора отправки.</p></div>
-</div>
-<p style="color:var(--muted);font-size:14px;margin-top:18px">Разворачиваем под вас и передаём с инструкцией.
-Хочешь посмотреть, как это работает — <a href="contact.html" style="color:var(--gold)">напиши</a>.</p>
-</div></section>
+      <form class="ds-filters" data-ds-filters>
+        <label class="ds-search">
+          <span class="ds-sr-only">Поиск по примерам</span>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+          <input type="search" name="query" placeholder="Тема, ниша или механика…" autocomplete="off">
+        </label>
+        <label class="ds-field"><span>Платформа</span><select name="platform" data-ds-platform><option value="all">Все платформы</option><option value="tiktok">TikTok</option><option value="instagram">Instagram</option><option value="youtube">YouTube</option></select></label>
+        <label class="ds-field"><span>Ниша</span><select name="niche" data-ds-niche><option value="all">Все ниши</option></select></label>
+        <label class="ds-field"><span>Период</span><select name="period"><option value="all">Всё время</option><option value="7">7 дней</option><option value="30" selected>30 дней</option><option value="90">90 дней</option></select></label>
+        <label class="ds-field"><span>Сначала</span><select name="sort"><option value="xfactor">X-сигнал</option><option value="velocity">Скорость</option><option value="views">Просмотры</option><option value="fresh">Свежие</option></select></label>
+        <button class="ds-reset" type="reset" data-ds-reset aria-label="Сбросить фильтры">Сбросить</button>
+      </form>
 
-<section id="plans"><div class="wrap">
-<h2>Тарифы</h2>
-<p class="lead">Три варианта: поставить систему у себя, работать в нашем кабинете или отдать тематику под ключ.
-Цена за линию — это направление целиком: производство роликов, банк готового, публикации с телефона, прогрев аккаунтов и отчёт.</p>
-<div class="grid">
-<div class="card reveal" style="padding:26px"><div class="bar" style="background:#FFD98A"></div>
-<div class="num">ВАРИАНТ 1</div><h3>Установочный пакет</h3>
-<p style="margin-bottom:14px">Система ставится у вас — на вашем сервере или компьютере.
-Свои нейросети, свои площадки, всё под вашим контролем.</p>
-<ul class="clean" style="font-size:14px">
-<li><b>Цена:</b> €209 разово, дальше поддержка €19 в месяц</li>
-<li><b>Ключи:</b> ваши</li>
-<li><b>Данные:</b> только у вас</li>
-<li><b>Поддержка и обновления:</b> постоянные</li>
-</ul></div>
-<div class="card reveal" style="padding:26px"><div class="bar" style="background:#8FC9FF"></div>
-<div class="num">ВАРИАНТ 2</div><h3>Работа на сайте</h3>
-<p style="margin-bottom:14px">Ничего не устанавливаете: заходите в браузере и работаете.
-Ключи нейросетей и аккаунты — свои.</p>
-<ul class="clean" style="font-size:14px">
-<li><b>Цена:</b> €19 в месяц за линию (до 20 роликов и 60 картинок)</li>
-<li><b>Ключи:</b> ваши</li>
-<li><b>Данные:</b> хранятся у нас, изолированно</li>
-<li><b>Поддержка и обновления:</b> включены</li>
-</ul></div>
-<div class="card reveal" style="padding:26px"><div class="bar" style="background:#68D8BC"></div>
-<div class="num">ВАРИАНТ 3</div><h3>Под ключ</h3>
-<p style="margin-bottom:14px">Ни о чём не думаете: наши нейросети, наша система,
-вы получаете готовые ролики и посты.</p>
-<ul class="clean" style="font-size:14px">
-<li><b>Цена:</b> €129 в месяц за линию, до 20 роликов и до 4 роликов ИИ-видео</li>
-<li><b>Ключи:</b> наши</li>
-<li><b>Данные:</b> у нас</li>
-<li><b>Поддержка и обновления:</b> включены</li>
-</ul></div>
-</div>
-<div class="card reveal" style="padding:26px;margin-top:18px">
-<div class="bar" style="background:#E9B16F"></div>
-<h3>ИИ-видео отдельной строкой</h3>
-<p style="margin-bottom:12px">Генерация видео нейросетью — это платные токены провайдера, поэтому она не входит в тариф.
-Три способа, любой на выбор:</p>
-<ul class="clean" style="font-size:14px">
-<li><b>Доплата за ролик:</b> €3 за 30 секунд в 720p, €6 в 1080p, пакет из 10 роликов — €29</li>
-<li><b>Свой аккаунт генератора:</b> подключаем ваш ключ, вы платите провайдеру напрямую — €12 в месяц за линию вместо €19</li>
-<li><b>Наша ссылка на генератор:</b> вы получаете скидку у провайдера, мы — его партнёрскую комиссию</li>
-</ul>
-</div>
-<p style="color:var(--muted);font-size:14px;margin-top:18px">14 дней бесплатно, без карты.
-Первые десять клиентов фиксируют цену навсегда. <a href="contact.html" style="color:var(--gold)">Написать</a>.</p>
-</div></section>
+      <div class="ds-status" aria-live="polite">
+        <p><strong data-ds-count>0</strong> <span data-ds-count-label>примеров найдено</span></p>
+        <p class="ds-signal-help" data-ds-help>Выше X-сигнал — заметнее отклонение от обычного результата автора в рамках этой демонстрации.</p>
+      </div>
 
-<section id="topics"><div class="wrap">
-<h2>Пример: что выходит у завода</h2>
-<p class="lead">Примеры направлений и оформления контента. У подключённых тем есть реальные ссылки; направления без аккаунтов остаются примерами для будущего запуска.</p>
-<div class="grid"><a class="card reveal" href="news.html"><div class="bar" style="background:#68D8BC"></div><div class="num">01</div><h3>Хорошие новости</h3><p>То, чего нет в топе: события, которые меняют день к лучшему.</p></a><a class="card reveal" href="science.html"><div class="bar" style="background:#8FC9FF"></div><div class="num">02</div><h3>Наука и природа</h3><p>Открытия, животные, космос и то, как устроен мир.</p></a><a class="card reveal" href="glam.html"><div class="bar" style="background:#FFB98A"></div><div class="num">03</div><h3>Эстетика</h3><p>Красивые кадры, стиль, интерьеры, атмосфера.</p></a><a class="card reveal" href="world.html"><div class="bar" style="background:#A6E3C6"></div><div class="num">04</div><h3>Мир</h3><p>Страны, города, люди и их устройство без политики.</p></a><a class="card reveal" href="life.html"><div class="bar" style="background:#FFD98A"></div><div class="num">05</div><h3>Жизненное</h3><p>Истории людей, из которых что-то понятно про себя.</p></a><a class="card reveal" href="facts.html"><div class="bar" style="background:#9ED8FF"></div><div class="num">06</div><h3>Факты</h3><p>Короткие проверенные факты — по одному в посте.</p></a><a class="card reveal" href="business.html"><div class="bar" style="background:#C7B7FF"></div><div class="num">07</div><h3>Бизнес</h3><p>Как устроены компании, деньги и работа.</p></a><a class="card reveal" href="health.html"><div class="bar" style="background:#8FE3B4"></div><div class="num">08</div><h3>Здоровье</h3><p>Сон, движение, питание — по доказательствам, а не по слухам.</p></a><a class="card reveal" href="soul.html"><div class="bar" style="background:#FFC2D1"></div><div class="num">09</div><h3>Душевные цитаты</h3><p>Слова, которые попадают в день.</p></a><a class="card reveal" href="bio.html"><div class="bar" style="background:#7FE0D0"></div><div class="num">10</div><h3>Биохакинг</h3><p>Практики для тела и головы — с проверкой на здравый смысл.</p></a>
-<a class="card reveal" href="vitrina.html">
-<div class="bar" style="background:#E9B16F"></div><div class="num">11</div>
-<h3>Товарка · Витрина</h3>
-<p>Товары, которые покупают: что заказывают, что рекламируют, сезонные подборки.</p>
-</a></div>
-<p style="margin:26px 0 14px;color:var(--gold);font-size:12.5px;letter-spacing:.18em;text-transform:uppercase">Живые примеры — открыть прямо сейчас</p>
-<div style="display:flex;gap:12px;flex-wrap:wrap">
-  <a class="btn" href="https://goodnews.mediawerstak.com/" target="_blank" rel="noopener">Линкер ветки «Хорошие новости» →</a>
-  <a class="btn" href="https://mira.mediawerstak.com/" target="_blank" rel="noopener">Ветка модели Mira Velsk →</a>
-  <a class="btn" href="https://link.mediawerstak.com/" target="_blank" rel="noopener">Все площадки MediaWerstak →</a>
-</div></div></section>
+      <div class="ds-grid" id="ds-results" role="tabpanel" aria-labelledby="ds-tab-videos" data-ds-results></div>
+      <noscript><p class="ds-lead">Включите JavaScript, чтобы посмотреть примеры и попробовать фильтры.</p></noscript>
+      <div class="ds-empty" data-ds-empty hidden>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <h3>По этим фильтрам примеров нет</h3>
+        <p>Сбросьте условия или попробуйте более широкую тему.</p>
+        <button type="button" data-ds-empty-reset>Показать всё</button>
+      </div>
+    </div>
 
-<section id="channels"><div class="wrap">
-<h2>Наши каналы</h2>
-<p class="lead">Подтверждённые профили наших направлений. Наличие аккаунта не означает, что автоматическая публикация в эту сеть уже подключена.</p>
-<h3 style="margin:26px 0 6px;font-size:19px">Хорошие новости · @goodnewstopic</h3>
-<p class="lead" style="margin-bottom:14px">Ежедневная лента только хороших новостей: наука, природа и люди, которые делают мир лучше.</p>
-<div class="socials"><a class="social on" href="https://t.me/goodnewstopic" target="_blank" rel="noopener noreferrer"><span>Telegram</span><span class="st">открыть ↗</span></a><a class="social on" href="https://www.instagram.com/goodnewstopic/" target="_blank" rel="noopener noreferrer"><span>Instagram</span><span class="st">открыть ↗</span></a><a class="social on" href="https://www.threads.com/@goodnewstopic" target="_blank" rel="noopener noreferrer"><span>Threads</span><span class="st">открыть ↗</span></a><a class="social on" href="https://www.youtube.com/@goodnewstopic" target="_blank" rel="noopener noreferrer"><span>YouTube Shorts</span><span class="st">открыть ↗</span></a><a class="social on" href="https://www.tiktok.com/@goodnewstopic" target="_blank" rel="noopener noreferrer"><span>TikTok</span><span class="st">открыть ↗</span></a><a class="social on" href="https://x.com/goodnewstopic" target="_blank" rel="noopener noreferrer"><span>X</span><span class="st">открыть ↗</span></a><a class="social on" href="https://www.pinterest.com/goodnewstopic/" target="_blank" rel="noopener noreferrer"><span>Pinterest</span><span class="st">открыть ↗</span></a><a class="social on" href="https://www.reddit.com/user/goodnewstopic2399/" target="_blank" rel="noopener noreferrer"><span>Reddit</span><span class="st">открыть ↗</span></a><a class="social on" href="https://www.facebook.com/share/1Bnw8At4ts/" target="_blank" rel="noopener noreferrer"><span>Facebook</span><span class="st">открыть ↗</span></a><a class="social on" href="https://goodnews.mediawerstak.com/#news" target="_blank" rel="noopener noreferrer"><span>Все ссылки</span><span class="st">открыть ↗</span></a></div>
+    <div class="ds-workflow" aria-label="Как разведка переходит в производство">
+      <div class="ds-workflow-copy">
+        <p class="ds-kicker">ОТ СИГНАЛА ДО ГОТОВОГО ФАЙЛА</p>
+        <h3>Разведка запускает полный цикл производства.</h3>
+        <p>Выберите механику, разберите хук и сцены, адаптируйте под свой голос — сборка продолжится в WERSTAK.</p>
+        <a href="features.html">Смотреть все возможности</a>
+      </div>
+      <ol class="ds-pipeline">
+        <li><b>01</b><span><strong>Найти сигнал</strong><small>Видео · ниша · товар</small></span></li>
+        <li><b>02</b><span><strong>Разобрать механику</strong><small>Хук · сцены · темп</small></span></li>
+        <li><b>03</b><span><strong>Собрать своё</strong><small>Сценарий · голос · визуал</small></span></li>
+        <li><b>04</b><span><strong>Отдать в WERSTAK</strong><small>Монтаж · форматы · экспорт</small></span></li>
+      </ol>
+    </div>
 
-<h3 style="margin:34px 0 6px;font-size:19px">Наша модель — Mira Velsk · @miravelsk</h3>
-<p class="lead" style="margin-bottom:14px">Собственный персонаж завода: фото и ролики, сделанные с нуля. Не сток и не чужие кадры.</p>
-<div class="socials"><a class="social on" href="https://t.me/miravelsk" target="_blank" rel="noopener noreferrer"><span>Telegram</span><span class="st">открыть ↗</span></a><a class="social on" href="https://www.instagram.com/miravelsk/" target="_blank" rel="noopener noreferrer"><span>Instagram</span><span class="st">открыть ↗</span></a><a class="social on" href="https://www.threads.com/@miravelsk" target="_blank" rel="noopener noreferrer"><span>Threads</span><span class="st">открыть ↗</span></a><a class="social on" href="https://www.youtube.com/@miravelsk" target="_blank" rel="noopener noreferrer"><span>YouTube Shorts</span><span class="st">открыть ↗</span></a><a class="social on" href="https://www.tiktok.com/@miravelsk3" target="_blank" rel="noopener noreferrer"><span>TikTok</span><span class="st">открыть ↗</span></a><a class="social on" href="https://x.com/MiraVelsk" target="_blank" rel="noopener noreferrer"><span>X</span><span class="st">открыть ↗</span></a><a class="social on" href="https://www.facebook.com/profile.php?id=100093574665815" target="_blank" rel="noopener noreferrer"><span>Facebook</span><span class="st">открыть ↗</span></a><a class="social on" href="https://mira.mediawerstak.com/" target="_blank" rel="noopener noreferrer"><span>Все ссылки</span><span class="st">открыть ↗</span></a></div>
-</div></section>
+    <ul class="ds-capabilities" aria-label="Возможности разведки и производства">
+      <li><span>01</span>Хантер трендов</li><li><span>02</span>Разбор ролика</li><li><span>03</span>Карта ниш</li><li><span>04</span>Товарные углы</li>
+      <li><span>05</span>UGC-сценарии</li><li><span>06</span>Стоковые кадры</li><li><span>07</span>Сцены и монтаж</li><li><span>08</span>Озвучка</li>
+    </ul>
+  </div>
+</section>
+<section class="section" id="how"><div class="container"><div class="section-head"><div><div class="eyebrow">Связанный рабочий процесс</div><h2>От идеи до<br>готового выпуска.</h2></div><p class="intro">У каждой темы — свои правила, материалы и история. Следующий шаг всегда перед глазами.</p></div>
+<figure class="ig-system" aria-labelledby="ig-title">
+<figcaption class="ig-caption"><strong id="ig-title">Один проект. Связанные инструменты.</strong><span>Пример схемы производства</span></figcaption>
+<div class="ig-switches" role="group" aria-label="Пример производственного сценария"><button type="button" data-ig-mode="media" aria-pressed="true">Медиа и новости</button><button type="button" data-ig-mode="goods" aria-pressed="false">Товарный креатив</button><button type="button" data-ig-mode="story" aria-pressed="false">Истории</button></div>
+<div class="ig-diagram">
+<svg class="ig-connectors" viewBox="0 0 1000 350" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="ig-gold"><stop stop-color="#77ddbd"/><stop offset="1" stop-color="#f5ca78"/></linearGradient></defs><g fill="none" stroke="url(#ig-gold)" stroke-width="1.2"><path d="M240 58C340 58 340 175 420 175"/><path d="M240 175H420"/><path d="M240 292C340 292 340 175 420 175"/><path d="M580 175C660 175 660 58 760 58"/><path d="M580 175H760"/><path d="M580 175C660 175 660 292 760 292"/></g><g class="ig-current" fill="none" stroke="#f5ca78" stroke-width="2" stroke-dasharray="3 100"><path d="M240 58C340 58 340 175 420 175"/><path d="M580 175C660 175 660 292 760 292"/></g></svg>
+<div class="ig-inputs"><div class="ig-node"><span class="ig-node-icon">✦</span><div><small>Найти</small><strong data-ig-input="0">Тема и первоисточники</strong></div></div><div class="ig-node"><span class="ig-node-icon">▧</span><div><small>Подготовить</small><strong data-ig-input="1">Факты и материалы</strong></div></div><div class="ig-node"><span class="ig-node-icon">≋</span><div><small>Настроить</small><strong data-ig-input="2">Правила вашей линии</strong></div></div></div>
+<div class="ig-core"><div class="ig-core-brand"><img src="assets/logo_small.png" width="64" height="64" alt="Оригинальный логотип MediaWerstak"><div><span>MediaWerstak</span><strong>WERSTAK</strong></div></div><p data-ig-brief>Отобрать сюжет и собрать свой выпуск.</p><div class="ig-stages"><span>Сценарий</span><span>Визуал</span><span>Голос</span><span>Музыка</span></div><div class="ig-timeline" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="ig-core-foot"><span>Ваш контекст</span><span>Ваше решение</span></div></div>
+<div class="ig-outputs"><div class="ig-output"><img src="assets/product/trend-city.webp" width="60" height="60" alt="" loading="lazy"><div><small>Рассказать</small><strong data-ig-output="0">Карусель с новостями</strong></div><span class="ig-format">4:5</span></div><div class="ig-output"><img src="assets/product/story-cinema.webp" width="60" height="60" alt="" loading="lazy"><div><small>Показать</small><strong data-ig-output="1">Вертикальный ролик</strong></div><span class="ig-format">9:16</span></div><div class="ig-output"><img src="assets/product/product-design.webp" width="60" height="60" alt="" loading="lazy"><div><small>Сохранить</small><strong data-ig-output="2">Файл и версии выпуска</strong></div><span class="ig-format">MP4</span></div></div>
+</div><div class="ig-bottom"><span><i></i>Проверка источников</span><span><i></i>Контроль результата</span><span><i></i>Согласование выпуска</span></div>
+<p class="ig-explanation" data-ig-explanation aria-live="polite">Источник и исходные материалы связаны с выпуском. Форматы готовятся под выбранные площадки.</p></figure><div class="flow"><article class="flow-step"><div class="flow-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 7 7 3-7 3-3 7-3-7-7-3 7-3Z"/></svg></div><h3>Идея</h3><p>Тема, аудитория и замысел. Сохраните то, что хотите рассказать.</p></article><article class="flow-step"><div class="flow-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8" cy="8" r="2"/><path d="m3 18 6-6 4 4 3-3 5 5"/></svg></div><h3>Материалы</h3><p>Источники, фото, видео и референсы, связанные с вашим выпуском.</p></article><article class="flow-step"><div class="flow-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v5m8-5v5m-6 4 5 3-5 3Z"/></svg></div><h3>WERSTAK</h3><p>Сцены, изображения, озвучка и монтаж в одном процессе.</p></article><article class="flow-step"><div class="flow-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m21 3-7 19-4-8-8-4Z M10 14 21 3"/></svg></div><h3>Выпуск</h3><p>Проверьте результат. Скачайте файл или передайте его на публикацию.</p></article></div></div></section>
 
-<section id="platforms"><div class="wrap">
-<h2>Площадки и свои форматы</h2>
-<p class="lead">Целевая схема: из одного выпуска — карусель, вертикальное видео или пост с фото. Адаптеры и автоматическая отправка подключаются отдельно. Ниже — подтверждённые ссылки самого проекта.</p>
-<div class="socials"><a class="social on" href="https://t.me/mediawerstak" target="_blank" rel="noopener"><span>Telegram</span><span class="st">есть</span></a><a class="social on" href="https://x.com/Mediawerstak" target="_blank" rel="noopener"><span>X</span><span class="st">есть</span></a><a class="social on" href="https://www.pinterest.com/mediawerstak/" target="_blank" rel="noopener"><span>Pinterest</span><span class="st">есть</span></a><a class="social on" href="https://link.mediawerstak.com" target="_blank" rel="noopener"><span>Все ссылки</span><span class="st">есть</span></a><a class="social off"><span>TikTok</span><span class="st">скоро</span></a><a class="social off"><span>Instagram</span><span class="st">скоро</span></a><a class="social off"><span>YouTube</span><span class="st">скоро</span></a><a class="social off"><span>Facebook</span><span class="st">скоро</span></a></div></div></section>
+<section class="section section-rule" id="product"><div class="container product-demo"><div><div class="eyebrow">Внутри MediaWerstak</div><h2>У каждого выпуска<br>всё на месте.</h2><p class="intro">От исходного материала до версии для площадки. Посмотрите, как связаны этапы.</p>
+<div class="demo-tabs" role="tablist" aria-label="Этапы работы" aria-orientation="horizontal"><button class="demo-tab" role="tab" id="tab-materials" aria-controls="demo-materials" aria-selected="true" data-demo-tab>Материалы<small>Исходники и контекст выпуска</small></button><button class="demo-tab" role="tab" id="tab-scenes" aria-controls="demo-scenes" aria-selected="false" tabindex="-1" data-demo-tab>Сцены<small>Подача, голос и последовательность</small></button><button class="demo-tab" role="tab" id="tab-release" aria-controls="demo-release" aria-selected="false" tabindex="-1" data-demo-tab>Результат<small>Проверка и версии для площадок</small></button></div></div>
+<div class="demo-canvas"><div class="demo-panel" id="demo-materials" role="tabpanel" aria-labelledby="tab-materials" tabindex="0" data-demo-panel><p class="demo-label">Материалы · новый выпуск</p><div class="demo-materials"><figure><img src="assets/product/story-cinema.webp" alt="Кинематографический мир с золотым кольцом и исследователем" width="400" height="225" loading="lazy"><figcaption>Основной кадр</figcaption></figure><figure><img src="assets/product/trend-city.webp" alt="Ботанический павильон на закате" width="400" height="225" loading="lazy"><figcaption>Атмосфера</figcaption></figure><figure><img src="assets/product/product-design.webp" alt="Рекламная композиция с мятными наушниками" width="400" height="225" loading="lazy"><figcaption>Референс</figcaption></figure></div><div class="demo-summary"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v11H3Z"/></svg><div><strong>Одна история — общий контекст</strong><p>Исходники, описание и выбранный стиль хранятся вместе с выпуском.</p></div></div></div>
+<div class="demo-panel" id="demo-scenes" role="tabpanel" aria-labelledby="tab-scenes" tabindex="0" data-demo-panel hidden><p class="demo-label">WERSTAK · сцены и последовательность</p><div class="scene-row"><div class="scene-card"><img src="assets/product/story-cinema.webp" alt="Сцена: исследователь и новый мир" width="400" height="225" loading="lazy"><div>Первый кадр<small>Задать настроение</small></div></div><div class="scene-card"><img src="assets/product/trend-city.webp" alt="Сцена: город и ботанический павильон" width="400" height="225" loading="lazy"><div>Развитие<small>Добавить движение</small></div></div><div class="scene-card"><img src="assets/product/product-design.webp" alt="Сцена: рекламная композиция товара" width="400" height="225" loading="lazy"><div>Завершение<small>Собрать историю</small></div></div></div><div class="demo-summary"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-4 0h8"/></svg><div><strong>Своё решение для каждого этапа</strong><p>Материалы, выбранный голос, музыка и настройки сборки относятся к конкретному выпуску.</p></div></div></div>
+<div class="demo-panel" id="demo-release" role="tabpanel" aria-labelledby="tab-release" tabindex="0" data-demo-panel hidden><p class="demo-label">Результат · версии и экспорт</p><div class="export-preview"><img src="assets/product/product-design.webp" alt="Вертикальная версия материала для социальных сетей" width="270" height="480" loading="lazy"><div><h3>Одна идея.<br>Несколько форматов.</h3><p>Подготовьте результат под выбранную площадку, просмотрите и сохраните.</p><div class="format-pills"><span>9:16</span><span>16:9</span><span>Фото и видео</span></div></div></div><div class="demo-summary"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><div><strong>Вы управляете выпуском</strong><p>Публикация требует подключённого аккаунта и проверенного адаптера площадки.</p></div></div></div><p class="demo-caption">Демонстрационный пример организации выпуска.</p></div></div></section>
 
-<section id="how"><div class="wrap">
-<h2>Как это работает</h2>
-<p class="lead">Целевой путь выпуска: источники → отбор → готовый материал → согласование → публикация. Доступные этапы и следующие подключения перечислены на странице возможностей.</p>
-<div class="steps"><div class="step reveal"><h4>Собираем</h4><p>Список источников темы, проверка фактов и причин выбора. Автоматические коллекторы — следующий этап.</p></div><div class="step reveal"><h4>Собираем в выпуск</h4><p>Факты и исходники в мастер-выпуске, связанные черновики и локальная сборка файла. Полная автоматизация студии развивается.</p></div><div class="step reveal"><h4>Публикуем по графику</h4><p>Подготовка пакета и проверка целевого аккаунта. Отправка через телефон принимается отдельно по каждой сети.</p></div></div></div></section>
+<section class="section section-rule" id="solutions"><div class="container"><div class="section-head"><div><div class="eyebrow">Для ваших задач</div><h2>Ваш формат работы.<br>Общая система.</h2></div><a class="text-link" href="features.html">Изучить возможности</a></div><div class="solution-grid"><article class="solution-card"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5a16 16 0 0 0-10-2v16a16 16 0 0 1 10 2 16 16 0 0 1 10-2V3a16 16 0 0 0-10 2Zm0 0v16"/></svg><h3>Авторам и медиа</h3><p>Ведите тематические линии и сохраняйте стиль от выпуска к выпуску.</p><ul><li>Новости, истории и объяснения</li><li>Источники и правила подачи</li><li>Карусели и короткие видео</li></ul></article><article class="solution-card"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8" cy="8" r="2"/><path d="m3 18 6-6 4 4 3-3 5 5"/></svg><h3>Брендам и магазинам</h3><p>Собирайте материалы продукта, концепции и версии рекламных креативов.</p><ul><li>Фото и видео товара</li><li>Сценарии и визуальные референсы</li><li>Форматы под разные площадки</li></ul></article><article class="solution-card"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V3h8v4M3 12a19 19 0 0 0 18 0M10 13h4"/></svg><h3>Командам и студиям</h3><p>Организуйте проекты, подключения и согласование результата.</p><ul><li>Отдельные линии и материалы</li><li>Контроль очереди и выпусков</li><li>Общая история работы</li></ul></article></div></div></section>
 
-<section><div class="wrap panel reveal">
-<h4>Модульная контент-студия</h4>
-<h2 style="margin-bottom:8px">Начните с темы и первого выпуска</h2>
-<p class="lead" style="margin-bottom:0">Контент-план, визуал, тексты, фильтр источников и график —
-всё в одном месте. Подходит тем, кто ведёт свой проект и устал придумывать посты,
-и тем, кто хочет запустить контент под своим брендом на готовой базе.
-<a href="contact.html" style="color:var(--gold)">Написать нам →</a></p>
-</div></section>
-<footer><div class="wrap foot">
-<div style="display:flex;align-items:center;gap:14px">
-<img class="mw" src="assets/logo_small.png" width="54" height="54" alt="MediaWerstak">
-<div><b style="color:#F3F5F9">MediaWerstak</b> · CONTENT FACTORY<br>Not your feed · Не ваша лента</div></div>
-<div style="text-align:right"><a href="https://t.me/mediawerstak" target="_blank" rel="noopener">Telegram</a> · <a href="https://x.com/Mediawerstak" target="_blank" rel="noopener">X</a> · <a href="https://www.pinterest.com/mediawerstak/" target="_blank" rel="noopener">Pinterest</a> · <a href="https://link.mediawerstak.com" target="_blank" rel="noopener">все ссылки</a><br>
-<a href="https://link.mediawerstak.com" target="_blank" rel="noopener" style="color:var(--gold)">
-все площадки → link.mediawerstak.com</a></div>
-</div>
-<div class="wrap footline">
-<a href="catalog.html">Каталог направлений</a>
-<a href="solution.html">Что входит в решение</a>
-<a href="features.html">Все возможности</a>
-<a href="help.html">Инструкция пользователя</a>
-<a href="delivery.html">Доступ и оплата</a>
-<a href="legal.html">Условия и возврат</a>
-<a href="legal.html#privacy">Политика конфиденциальности</a>
-<a href="contact.html">Контакты</a>
-</div></footer>
+<section class="section section-rule" id="examples"><div class="container"><div class="section-head"><div><div class="eyebrow">Материалы проекта</div><h2>Посмотрите,<br>что получается.</h2></div><p class="intro">Новые визуалы для этой презентации. Кинематографические истории, необычные идеи и рекламные композиции.</p></div><div class="examples-grid"><article class="example"><a href="examples.html"><div class="example-media"><img src="assets/product/story-cinema.webp" alt="Новый визуал для кинематографической истории" width="640" height="360" loading="lazy"></div><div class="example-caption"><span>Истории и видео</span><h3>Мир, который хочется увидеть</h3><p>Кинематографическая идея, голос и музыкальная атмосфера.</p></div></a></article><article class="example"><a href="#discovery"><div class="example-media"><img src="assets/product/trend-city.webp" alt="Новая визуальная идея: ботанический город" width="400" height="500" loading="lazy"></div><div class="example-caption"><span>Идеи и тренды</span><h3>Необычный ракурс</h3><p>Визуальный хук для нового собственного сюжета.</p></div></a></article><article class="example"><a href="#discovery"><div class="example-media"><img src="assets/product/product-design.webp" alt="Новый рекламный креатив с наушниками" width="400" height="500" loading="lazy"></div><div class="example-caption"><span>Товарка и креативы</span><h3>Товар в центре истории</h3><p>Идея подачи, предметная сцена и рекламный визуал.</p></div></a></article></div><a class="text-link" href="examples.html">Открыть примеры видео</a></div></section>
 
-(function(){var els=document.querySelectorAll('.reveal');
-if(!('IntersectionObserver'in window)){els.forEach(function(e){e.classList.add('in')});return}
-var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
-els.forEach(function(e){io.observe(e)});})();
-(function(){document.querySelectorAll('[data-copy]').forEach(function(b){
-var t=document.querySelector(b.getAttribute('data-copy'));if(!t)return;
-b.addEventListener('click',function(){
-var label=b.textContent;
-function done(){b.textContent='Скопировано';setTimeout(function(){b.textContent=label},1600)}
-function fallback(){var r=document.createRange();r.selectNodeContents(t);
-var s=window.getSelection();s.removeAllRanges();s.addRange(r);
-try{document.execCommand('copy');done()}catch(e){}}
-if(navigator.clipboard&&navigator.clipboard.writeText){
-navigator.clipboard.writeText(t.innerText).then(done,fallback)}else{fallback()}
-})});})();
+<section class="section"><div class="container"><div class="model-band"><div><div class="eyebrow">Нейросети и вычисления</div><h2>Выбирайте,<br>на чём создавать.</h2><p class="intro">Сравнивайте примеры, слушайте голоса и подбирайте доступные движки под задачу и компьютер.</p><a class="text-link" href="download.html#models">Как устроена работа с моделями</a></div><div class="engine-stack"><div class="engine-row"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 22h8m-4-5v5"/></svg><div><strong>Ваш компьютер</strong><small>Локальные модели и свои файлы</small></div><span>ОЗУ · GPU<br>Свободное место</span></div><div class="engine-row"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 19a5 5 0 0 1-1-10 7 7 0 0 1 13-2 6 6 0 0 1 0 12Z"/></svg><div><strong>Внешний сервис</strong><small>Поддерживаемый провайдер и ваш ключ</small></div><span>Подключение<br>и лимиты</span></div><div class="engine-row"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M8 2v3m8-3v3M8 19v3m8-3v3M2 8h3m-3 8h3m14-8h3m-3 8h3"/></svg><div><strong>Выделенные мощности</strong><small>Вариант подключения по задаче</small></div><span>По согласованию</span></div></div></div></div></section>
 
-</body></html>
+<section class="section" id="plans"><div class="container"><div class="section-head"><div><div class="eyebrow">Способы подключения</div><h2>Работайте так,<br>как удобно вам.</h2></div><p class="intro">Установка, размещённый кабинет или производство с нашей помощью. Доступность модулей уточняем перед запуском.</p></div><div class="plans-grid"><article class="plan"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 22h8m-4-5v5"/></svg><h3>На вашем компьютере</h3><p>Свои данные, свои ключи и локальные инструменты.</p><div class="price">€209 <small>разово</small></div><div class="price-note">Далее поддержка — €19 в месяц</div><ul><li>Установочная сборка</li><li>Настройка под оборудование</li><li>Инструкция по запуску</li></ul><a class="button" href="download.html">Посмотреть установку</a></article><article class="plan featured"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 19a5 5 0 0 1-1-10 7 7 0 0 1 13-2 6 6 0 0 1 0 12Z"/></svg><h3>Работа в кабинете</h3><p>Доступ через браузер, ваши аккаунты и ключи провайдеров.</p><div class="price">€19 <small>/ месяц за линию</small></div><div class="price-note">До 20 роликов и 60 изображений</div><ul><li>Размещённое рабочее место</li><li>Сохранение материалов и истории</li><li>Поддержка и обновления</li></ul><a class="button primary" href="contact.html">Обсудить подключение</a></article><article class="plan"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V3h8v4M3 12a19 19 0 0 0 18 0M10 13h4"/></svg><h3>Производство под ключ</h3><p>Настройка линии и подготовка контента с нашей помощью.</p><div class="price">€129 <small>/ месяц за линию</small></div><div class="price-note">Состав производства согласуем заранее</div><ul><li>Настройка тематики и подачи</li><li>Подготовка выпусков</li><li>Согласование результата</li></ul><a class="button" href="contact.html">Обсудить задачу</a></article></div><p class="plans-note">Оплата генераций, включённые объёмы и поддержка зависят от выбранного варианта. Перед подключением подтверждаем состав и итоговую стоимость. <a href="delivery.html">Доступ и оплата</a> · <a href="legal.html">Условия</a></p></div></section>
+
+<section class="section section-rule"><div class="container faq-grid"><div><div class="eyebrow">Перед началом</div><h2>Понятно<br>с первого шага.</h2><a class="text-link" href="help.html">Полная инструкция</a></div><div class="faq-list"><details><summary>Можно установить MediaWerstak на компьютер?</summary><p>Да. Есть локальная сборка для Mac с Apple Silicon, Linux и Windows через Ubuntu/WSL. Текущая установка требует Python и FFmpeg. Подробности — на <a href="download.html">странице установки</a>.</p></details><details><summary>Можно использовать свои нейросети?</summary><p>Предусмотрены локальные движки и подключения к внешним сервисам. Поддержка зависит от конкретного этапа и адаптера. Выбор модели, её установка и проверка подключения выполняются отдельно.</p></details><details><summary>Можно просто получить готовый файл?</summary><p>Да. Подготовленный материал можно скачать и опубликовать самостоятельно. Для автоматической отправки нужны настроенный аккаунт, устройство или API и проверка конкретной площадки.</p></details><details><summary>Все возможности уже подключены?</summary><p>В проекте есть работающие сценарии и модули в развитии. Их текущие границы описаны в <a href="features.html">обзоре возможностей</a>. Состав вашего рабочего места подтверждаем перед подключением.</p></details><details><summary>С чего начать?</summary><p>Выберите один пример задачи: ролик, карусель или регулярная тематическая линия. Напишите, какие площадки и оборудование у вас есть, — согласуем подходящий вариант запуска.</p></details></div></div></section>
+<div class="container"><section class="closing"><div><div class="eyebrow">Начнём с вашей задачи</div><h2>У каждого проекта<br>есть своя история.</h2><p>Расскажите, какой контент хотите создавать. Подберём формат, инструменты и способ работы.</p></div><a class="button primary" href="contact.html">Обсудить мой проект</a></section></div>
+</main><footer class="site-footer"><div class="container"><div class="footer-grid">
+<div><a class="footer-brand" href="index.html">Media<span>Werstak</span></a><p>Идеи, производство и выпуск контента. Ваша система, ваш рабочий процесс.</p></div>
+<div><h3>Продукт</h3><a href="features.html">Возможности</a><a href="examples.html">Примеры работ</a><a href="download.html">Установка и модели</a><a href="index.html#plans">Варианты работы</a></div>
+<div><h3>Ресурсы</h3><a href="help.html">Инструкция</a><a href="catalog.html">Направления контента</a><a href="about.html">О проекте</a><a href="agent.html">Как устроен агент</a></div>
+<div><h3>Связаться</h3><a href="contact.html">Контакты и запуск</a><a href="https://t.me/mediawerstak">Канал проекта</a><a href="https://link.mediawerstak.com/">Наши площадки</a><a href="delivery.html">Доступ и оплата</a></div>
+</div><div class="footer-bottom"><span>© 2026 MediaWerstak · Not your feed</span><span><a href="legal.html">Условия</a> · <a href="legal.html#privacy">Конфиденциальность</a></span></div></div></footer><aside class="sound-dock" aria-label="Звук на сайте"><span class="sound-dock__label">Атмосфера</span><button type="button" data-music-toggle aria-pressed="false">Включить музыку</button><button type="button" data-narration-toggle aria-pressed="false">Рассказ · 30 с</button><label class="sound-volume"><span class="sr-only">Громкость музыки</span><input data-music-volume type="range" min="0" max="50" value="16" aria-label="Громкость музыки"></label><span class="sr-only" data-sound-status role="status"></span></aside><audio id="ambient-audio" src="assets/product/ambient.mp3" preload="none" loop></audio><audio id="narration-audio" src="assets/product/narration.mp3" preload="none"></audio></body></html>
