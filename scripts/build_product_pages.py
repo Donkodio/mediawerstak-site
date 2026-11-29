@@ -10,6 +10,7 @@ from product_information import write_information_pages, information_teaser
 from product_support import write_support_page
 from product_workspace import write_workspace_pages
 from site_shell import HEADER, FOOTER, update_shared_shell
+from check_project_identity import assert_project_identity
 
 ROOT = Path(__file__).resolve().parents[1]
 PATHS = {
@@ -100,6 +101,7 @@ EXAMPLES = f'''
 '''
 
 if __name__ == '__main__':
+    assert_project_identity(ROOT)
     (ROOT / 'index.html').write_text(page('MediaWerstak — ваш контент. Весь процесс. Один верстак.', 'Студия контента MediaWerstak: идеи, материалы, видео, карусели и подготовка публикаций. Работа в кабинете или на своём компьютере.', 'index.html', HOME, 'home'), encoding='utf8')
     (ROOT / 'download.html').write_text(page('Установка и модели — MediaWerstak', 'Локальная сборка MediaWerstak: Mac Apple Silicon, Linux и Windows через WSL. Зависимости, подключение моделей и первый запуск.', 'download.html', DOWNLOAD, 'download-page'), encoding='utf8')
     (ROOT / 'examples.html').write_text(page('Примеры и презентация — MediaWerstak', 'Новые визуальные концепции MediaWerstak: истории, тренды и товарные креативы. Презентация с озвучкой и музыкой.', 'examples.html', EXAMPLES, 'home'), encoding='utf8')
@@ -107,4 +109,5 @@ if __name__ == '__main__':
     write_support_page(page, ROOT)
     write_workspace_pages(page, ROOT)
     update_shared_shell(ROOT)
+    assert_project_identity(ROOT)
     print('Built product pages, information, support and shared navigation')
