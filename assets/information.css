@@ -1,0 +1,132 @@
+/* Product reference pages and the compact homepage links to them. */
+.ip-container {
+  --ip-surface: #111c2a;
+  --ip-border: #354353;
+  --ip-soft: #bdc7d1;
+}
+.ip-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.18fr) minmax(0, .82fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: center;
+  padding-block: clamp(3rem, 7vw, 6rem);
+}
+.ip-hero h1 {
+  margin: 1.15rem 0;
+  max-width: 18ch;
+  font: 500 clamp(2.5rem, 5.4vw, 5.45rem)/1.02 var(--serif);
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+.ip-hero .intro, .ip-intro, .ip-prose {
+  color: var(--ip-soft);
+  font-size: clamp(1.06rem, 1.5vw, 1.24rem);
+  line-height: 1.6;
+  max-width: 65ch;
+}
+.ip-hero .actions {flex-wrap: wrap}
+.ip-hero .eyebrow, .ip-teaser .eyebrow {font-size: .875rem}
+.ip-diagram, .ip-brand-figure {
+  margin: 0;
+  padding: clamp(1.25rem, 3vw, 2.75rem);
+  min-width: 0;
+  background: radial-gradient(ellipse at top right, #213b45 0%, transparent 65%), var(--ip-surface);
+  border: 1px solid var(--ip-border);
+  border-radius: 1.2rem;
+}
+.ip-diagram figcaption, .ip-caption, .ip-label {
+  color: var(--mint);
+  font-size: .9rem;
+  line-height: 1.5;
+  font-weight: 600;
+}
+.ip-diagram figcaption, .ip-caption {margin: 0 0 1.25rem}
+.ip-track, .ip-routes, .ip-links, .ip-topics {list-style: none; margin: 0; padding: 0}
+.ip-track {padding-inline-start: .5rem}
+.ip-track li {position: relative; padding: 0 0 1.3rem 1.6rem; border-inline-start: 1px solid #648882}
+.ip-track li:last-child {padding-bottom: 0; border-color: transparent}
+.ip-track li::before {content: ""; position: absolute; top: .45rem; left: -.34rem; width: .62rem; height: .62rem; background: var(--mint); border-radius: 100%}
+.ip-track li:nth-child(2)::before {background: var(--gold)}
+.ip-track strong, .ip-track span {display: block}
+.ip-track span, .ip-routes small {font-size: .94rem; color: var(--ip-soft)}
+.ip-routes li + li {border-top: 1px solid var(--ip-border)}
+.ip-routes a {display: flex; flex-direction: column; align-items: flex-start; padding: .7rem 0; gap: .15rem}
+.ip-routes span {font-size: 1.1rem; font-weight: 600}
+.ip-routes a:hover span, .ip-story:hover h3 {color: var(--gold); text-decoration: underline; text-underline-offset: .22em}
+.ip-section, .ip-teaser {border-top: 1px solid var(--line); padding-block: clamp(2.5rem, 5.25vw, 5rem)}
+.ip-section h2, .ip-teaser h2 {
+  max-width: 26ch; margin: 0 0 1.5rem; font: 500 clamp(2rem, 3.75vw, 3.65rem)/1.1 var(--serif);
+  letter-spacing: -.032em; text-wrap: balance;
+}
+.ip-teaser h2 {margin-top: .8rem}
+.ip-intro {margin: -.4rem 0 1.8rem}
+.ip-container h3, .ip-teaser h3 {
+  margin: .4rem 0 .7rem; font-size: clamp(1.22rem, 2vw, 1.6rem); line-height: 1.25; letter-spacing: -.015em;
+}
+.ip-container article p, .ip-teaser article p {font-size: 1.025rem; color: #bdc7d1; margin: 0 0 1rem; line-height: 1.65}
+.ip-container a:focus-visible, .ip-teaser a:focus-visible {outline: 2px solid var(--gold); outline-offset: 3px}
+.ip-links, .ip-topics {display: flex; flex-wrap: wrap; column-gap: 1.3rem; row-gap: .35rem}
+.ip-section > .ip-links {margin-top: 1.25rem}
+.ip-link, .ip-links a, .ip-topics a {display: inline-block; padding-block: .25rem; color: var(--gold); font-weight: 600; font-size: 1rem; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .23em; text-decoration-color: #9b825a}
+.ip-link:hover, .ip-links a:hover, .ip-topics a:hover {color: #fff1ca; text-decoration-color: currentColor}
+.ip-cards, .ip-pair, .ip-directory, .ip-featured, .ip-teaser-grid {display: grid; gap: 1.1rem}
+.ip-cards {grid-template-columns: repeat(3, minmax(0, 1fr))}
+.ip-pair, .ip-directory, .ip-featured, .ip-teaser-grid {grid-template-columns: repeat(2,minmax(0,1fr))}
+.ip-card, .ip-pair article, .ip-directory article, .ip-teaser-grid article {padding: clamp(1.2rem, 2.45vw, 2.25rem); border: 1px solid #354353; border-radius: .9rem; background: #111b28}
+.ip-card, .ip-teaser-grid article {display: flex; align-items: flex-start; flex-direction: column}
+.ip-card > .ip-link, .ip-teaser-grid article > .ip-link {margin-top: auto}
+.ip-directory .ip-links {flex-direction: column; align-items: flex-start}
+.ip-directory h3 {margin: 0 0 .85rem}
+.ip-exchanges {margin: 0}
+.ip-exchanges > div, .ip-mode-list article {
+  display: grid; grid-template-columns: minmax(0, .82fr) minmax(0,1.18fr); gap: clamp(1rem, 5vw, 4rem);
+  border-top: 1px solid var(--ip-border); padding-block: clamp(1.25rem, 2.5vw, 2.3rem);
+}
+.ip-exchanges dt {font: 500 clamp(1.35rem, 2.5vw, 2.05rem)/1.25 var(--serif); color: var(--gold)}
+.ip-exchanges dd {margin: 0; color: var(--ip-soft); font-size: 1.05rem}
+.ip-mode-list h3 {max-width: 23ch}
+.ip-mode-list article p {max-width: 62ch; margin-top: .22rem}
+.ip-mode-list article {scroll-margin-top: 5rem}
+.ip-brand-figure {display: grid; place-items: center; text-align: center; min-height: 17rem}
+.ip-brand-figure img {width: clamp(5rem, 10vw, 7rem); height: auto; border-radius: .7rem}
+.ip-brand-figure figcaption {margin-top: 1rem}
+.ip-brand-figure strong, .ip-brand-figure span {display: block}
+.ip-brand-figure strong {font-size: 1.5rem; color: var(--gold)}
+.ip-brand-figure span {font-size: .95rem; color: var(--ip-soft)}
+.ip-story {display: grid; grid-template-rows: auto 1fr; overflow: hidden; background: var(--ip-surface); border: 1px solid var(--ip-border); border-radius: .9rem}
+.ip-story img {width: 100%; aspect-ratio: 2.5; height: auto; object-fit: cover; background: #172333}
+.ip-story > div {padding: 1.25rem clamp(1.25rem,2.1vw,2rem)}
+.ip-story p {margin: 0; font-size: 1.025rem; color: var(--ip-soft)}
+.ip-topics {gap: .6rem}
+.ip-topics a {padding: .55rem .85rem; border: 1px solid var(--ip-border); border-radius: .5rem; text-decoration: none}
+.ip-topics a:hover {border-color: var(--gold)}
+.ip-closing h2 {margin-top: 0}
+.ip-teaser-grid article:first-child {border-top-color: #b59962}
+.ip-teaser-grid article:last-child {border-top-color: #74b5a1}
+@media (max-width: 800px) {
+  .ip-hero {grid-template-columns: 1fr; gap: 2rem}
+  .ip-cards {grid-template-columns: 1fr}
+  .ip-brand-figure {min-height: auto; grid-template-columns: auto 1fr; justify-items: start; gap: 1.5rem; text-align: start}
+  .ip-brand-figure figcaption {margin: 0}
+}
+@media (max-width: 580px) {
+  .ip-hero h1 {font-size: clamp(2.15rem,10.6vw,3.75rem); overflow-wrap: anywhere}
+  .ip-exchanges > div, .ip-mode-list article, .ip-pair, .ip-directory, .ip-featured, .ip-teaser-grid {grid-template-columns: 1fr}
+  .ip-exchanges > div, .ip-mode-list article {gap: .6rem}
+  .ip-hero .button, .ip-closing .button {max-width: 100%; white-space: normal; text-align: center}
+}
+.ip-voices {display: grid; grid-template-columns: minmax(0,.75fr) minmax(0,1.25fr); gap: 1.5rem; align-items: center; margin-top: 1.25rem; padding: clamp(1.2rem, 2.45vw, 2.25rem); background: var(--ip-surface); border: 1px solid var(--ip-border); border-radius: .9rem}
+.ip-voices p {font-size: 1rem; color: var(--ip-soft); margin: 0}
+.ip-voice-list {display: grid; gap: 1rem}
+.ip-voice-list span {display: block; font-size: .95rem; font-weight: 600; color: var(--mint); margin-bottom: .35rem}
+.ip-voice-list audio {width: 100%; max-width: 24rem; display: block}
+@media (max-width: 680px) {.ip-voices {grid-template-columns: 1fr}}
+.ip-breadcrumbs {padding-top: 1.4rem; color: #b8c4d0; font-size: .875rem}
+.ip-breadcrumbs ol {display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .65rem; list-style: none; margin: 0; padding: 0}
+.ip-breadcrumbs li + li {display: flex; align-items: center; gap: .65rem}
+.ip-breadcrumbs li + li::before {content: ""; width: .24rem; height: .24rem; background: #798797; border-radius: 100%}
+.ip-breadcrumbs a {text-decoration: underline; text-underline-offset: .18em}
+.ip-breadcrumbs a:hover {color: var(--gold)}
+.ip-breadcrumbs + .ip-hero {padding-top: clamp(2.2rem, 4.5vw, 4.5rem)}
+.sp-help,.sp-form{border:1px solid #34414a;border-radius:12px;padding:26px;background:#111b27}.sp-help>label,.sp-form label{display:grid;gap:8px;color:#e4e9e9;font-size:14px}.sp-search-row{display:flex;gap:10px;margin-top:12px}.sp-help input,.sp-form input,.sp-form textarea,.sp-form select{box-sizing:border-box;min-width:0;width:100%;background:#0b141f;border:1px solid #46535e;border-radius:7px;color:#e4e9e9;padding:12px;font:16px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}.sp-form textarea{resize:vertical}.sp-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.sp-form>label,.sp-form>[data-sp-prepared]{margin-top:20px}.sp-form-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}.sp-topics{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}.sp-topics button{min-height:38px;border:1px solid #4e5e59;border-radius:7px;background:transparent;color:#77ddbd;font:14px/1.4 inherit;font-size:14px;padding:8px 13px}.sp-answers article{padding-top:20px;margin-top:20px;border-top:1px solid #34414a}.sp-answers h3{font-size:20px;margin:0 0 10px}.sp-answers p{font-size:16px;color:#aebbc4;margin:0 0 13px}.sp-form [data-sp-copy]{margin-top:14px}.sp-help button:focus-visible,.sp-form button:focus-visible,.sp-help input:focus-visible,.sp-form input:focus-visible,.sp-form select:focus-visible,.sp-form textarea:focus-visible{outline:3px solid #77ddbd;outline-offset:3px}
+@media(max-width:650px){.sp-form-grid{grid-template-columns:1fr}.sp-search-row{flex-direction:column}.sp-help,.sp-form{padding:20px}}

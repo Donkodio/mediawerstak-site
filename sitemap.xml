@@ -1,7 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://mediawerstak.com/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-<url><loc>https://mediawerstak.com/about.html</loc><lastmod>2026-10-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://mediawerstak.com/about.html</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://mediawerstak.com/contact.html</loc><lastmod>2026-10-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://mediawerstak.com/agent.html</loc><lastmod>2026-10-25</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://mediawerstak.com/examples.html</loc><lastmod>2026-11-11</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -25,4 +25,4 @@
 <url><loc>https://mediawerstak.com/features.html</loc><lastmod>2026-11-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://mediawerstak.com/help.html</loc><lastmod>2026-11-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://mediawerstak.com/download.html</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-</urlset>
+<url><loc>https://mediawerstak.com/integrations.html</loc><lastmod>2026-11-28</lastmod></url><url><loc>https://mediawerstak.com/compute.html</loc><lastmod>2026-11-28</lastmod></url><url><loc>https://mediawerstak.com/knowledge.html</loc><lastmod>2026-11-28</lastmod></url><url><loc>https://mediawerstak.com/support.html</loc><lastmod>2026-11-28</lastmod></url><url><loc>https://mediawerstak.com/channels.html</loc><lastmod>2026-11-29</lastmod></url></urlset>

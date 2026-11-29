@@ -1,257 +1,35 @@
 <!doctype html>
-<html lang="ru">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>О проекте — MediaWerstak</title>
-<meta name="description" content="Контент-завод: 10 тематик, 7 площадок, ежедневный выход. Принципы и знаки бренда.">
-<link rel="canonical" href="https://mediawerstak.com/about.html">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="MediaWerstak">
-<meta property="og:title" content="О проекте — MediaWerstak">
-<meta property="og:description" content="Контент-завод: 10 тематик, 7 площадок, ежедневный выход. Принципы и знаки бренда.">
-<meta property="og:image" content="https://mediawerstak.com/assets/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="MediaWerstak — контент-завод">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://mediawerstak.com/assets/og.png">
-<meta name="theme-color" content="#0B101B">
-<link rel="icon" href="https://mediawerstak.com/favicon.ico" sizes="any">
-<link rel="icon" href="https://mediawerstak.com/assets/favicon-48.png" sizes="48x48" type="image/png">
-<link rel="icon" href="https://mediawerstak.com/assets/favicon-96.png" sizes="96x96" type="image/png">
-<link rel="icon" href="https://mediawerstak.com/assets/favicon-144.png" sizes="144x144" type="image/png">
-<link rel="icon" href="https://mediawerstak.com/assets/favicon-192.png" sizes="192x192" type="image/png">
-<link rel="icon" href="https://mediawerstak.com/assets/favicon-512.png" sizes="512x512" type="image/png">
-<link rel="apple-touch-icon" sizes="180x180" href="https://mediawerstak.com/assets/apple-touch-icon-180.png">
-<link rel="manifest" href="https://mediawerstak.com/site.webmanifest">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[
-{"@type":"Organization","@id":"https://mediawerstak.com/#org","name":"MediaWerstak","alternateName":"MediaWerstak Content Factory",
-"url":"https://mediawerstak.com/","logo":{"@type":"ImageObject","url":"https://mediawerstak.com/assets/favicon-512.png","width":512,"height":512},
-"image":"https://mediawerstak.com/assets/og.png","slogan":"Not your feed · Не ваша лента",
-"description":"Контент-завод: агент, который ведёт соцсети под ключ — контент, публикации, аналитика."},
-{"@type":"WebSite","@id":"https://mediawerstak.com/#site","url":"https://mediawerstak.com/","name":"MediaWerstak",
-"inLanguage":"ru","publisher":{"@id":"https://mediawerstak.com/#org"}}
-]}
-</script>
-<style>
-:root{--bg:#0B101B;--bg2:#0E1522;--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.10);
---text:#F3F5F9;--muted:#A9B4C6;--gold:#FFD98A;--gold2:#E9A24B;--mint:#68D8BC}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);
-font:400 17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Arial,sans-serif;
--webkit-font-smoothing:antialiased}
-body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
-background:radial-gradient(900px 600px at 12% -10%,rgba(233,162,75,.16),transparent 60%),
-radial-gradient(800px 600px at 92% 8%,rgba(104,216,188,.12),transparent 60%),
-radial-gradient(700px 500px at 50% 110%,rgba(143,201,255,.10),transparent 60%)}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1120px,92vw);margin:0 auto}
-header{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);
-background:rgba(11,16,27,.72);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;gap:14px;padding:14px 0}
-.nav img{width:46px;height:46px;border-radius:11px;box-shadow:0 6px 20px rgba(0,0,0,.45)}
-.brandname{font-weight:700;letter-spacing:.14em;font-size:15px;text-transform:uppercase}
-.brandname span{color:var(--gold)}
-.nav .links{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-end;
-font-size:14px;color:var(--muted)}
-.nav .links a:hover{color:var(--text)}
-@media(max-width:760px){.nav{flex-wrap:wrap}.nav .links{margin-left:0;width:100%;gap:14px;
-font-size:13px;padding-top:8px;justify-content:flex-start}}
-.hero{padding:52px 0 26px;text-align:center}
-.hero .logo{width:124px;height:124px;border-radius:30px;margin:0 auto 22px;display:block;
-box-shadow:0 30px 80px rgba(233,162,75,.28);animation:rise .9s ease both}
-h1{font-size:clamp(34px,6vw,64px);line-height:1.05;margin:0 0 14px;letter-spacing:-.02em}
-h1 em{font-style:normal;background:linear-gradient(92deg,var(--gold),var(--gold2) 55%,var(--mint));
--webkit-background-clip:text;background-clip:text;color:transparent}
-.tagline{color:var(--muted);font-size:clamp(15px,2.2vw,20px);margin:0 auto;max-width:640px}
-.pill{display:inline-block;margin-bottom:18px;padding:7px 14px;border:1px solid var(--line);
-border-radius:999px;font-size:12px;letter-spacing:.22em;color:var(--gold);text-transform:uppercase}
-.actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px}
-.btn{padding:14px 24px;border-radius:14px;font-weight:600;font-size:15px;border:1px solid var(--line);
-transition:transform .18s ease,border-color .18s ease}
-.btn:hover{transform:translateY(-2px);border-color:rgba(255,217,138,.55)}
-.btn.main{background:linear-gradient(92deg,var(--gold),var(--gold2));color:#16120A;border:0;
-box-shadow:0 16px 40px rgba(233,162,75,.28)}
-section{padding:44px 0}
-h2{font-size:clamp(24px,3.4vw,36px);margin:0 0 10px;letter-spacing:-.01em}
-.lead{color:var(--muted);margin:0 0 30px;max-width:720px}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(258px,1fr))}
-.card{position:relative;padding:22px;border:1px solid var(--line);border-radius:20px;
-background:var(--card);transition:transform .2s ease,border-color .2s ease,background .2s ease;overflow:hidden}
-.card:hover{transform:translateY(-4px);border-color:rgba(255,217,138,.4);background:rgba(255,255,255,.07)}
-.card .num{font-size:12px;letter-spacing:.2em;color:var(--muted)}
-.card h3{margin:10px 0 8px;font-size:20px}
-.card p{margin:0;color:var(--muted);font-size:15px}
-.card .bar{position:absolute;left:0;top:0;height:3px;width:100%;opacity:.85}
-.socials{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
-.social{display:flex;align-items:center;justify-content:space-between;padding:15px 18px;
-border:1px solid var(--line);border-radius:14px;background:var(--card);font-size:15px}
-.social .st{font-size:12px;color:var(--muted);letter-spacing:.08em}
-.social.on .st{color:var(--mint)}
-.social.off{opacity:.55}
-.steps{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));counter-reset:s}
-.step{padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
-.step:before{counter-increment:s;content:"0" counter(s);display:block;font-size:12px;
-letter-spacing:.2em;color:var(--gold);margin-bottom:10px}
-.step h4{margin:0 0 8px;font-size:17px}.step p{margin:0;color:var(--muted);font-size:15px}
-ul.clean{list-style:none;padding:0;margin:0}
-ul.clean li{padding:11px 0;border-bottom:1px dashed rgba(255,255,255,.10);color:var(--muted)}
-ul.clean li:last-child{border:0}
-ul.clean li b{color:var(--text);font-weight:600}
-.topic-hero{padding:64px 0 20px}
-.topic-hero .crumb{font-size:13px;color:var(--muted);letter-spacing:.06em;margin-bottom:18px}
-.topic-hero h1{font-size:clamp(30px,5vw,52px)}
-.two{display:grid;gap:28px;grid-template-columns:1.25fr .75fr;align-items:start}
-@media(max-width:860px){.two{grid-template-columns:1fr}}
-.panel{padding:24px;border:1px solid var(--line);border-radius:20px;background:var(--card)}
-.panel h4{margin:0 0 14px;font-size:15px;letter-spacing:.16em;color:var(--gold);text-transform:uppercase}
-.soon{display:inline-block;padding:5px 11px;border-radius:999px;border:1px solid var(--line);
-font-size:12px;color:var(--muted)}
-footer{padding:44px 0 60px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
-.foot{display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-content:space-between}
-.foot .mw{width:54px;height:54px;border-radius:14px}
-.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
-.reveal.in{opacity:1;transform:none}
-.ctabox{margin-top:6px;padding:30px;border-radius:24px;border:1px solid rgba(255,217,138,.35);
-background:linear-gradient(160deg,rgba(233,162,75,.15),rgba(104,216,188,.07) 62%,rgba(255,255,255,.03))}
-.ctabox h2{margin-bottom:10px}
-.apply{margin:18px 0 0;padding:16px 18px;border-radius:14px;border:1px dashed rgba(255,255,255,.20);
-background:rgba(0,0,0,.25);color:var(--muted);white-space:pre-wrap;
-font:400 14px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-.copybtn{margin-top:12px;cursor:pointer;padding:11px 20px;border-radius:12px;border:1px solid var(--line);
-background:transparent;color:var(--text);font-family:inherit;font-size:14px;font-weight:600;
-transition:border-color .18s ease}
-.copybtn:hover{border-color:rgba(255,217,138,.55)}
-.note{color:var(--muted);font-size:13px;margin:14px 0 0}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0;padding:0;list-style:none}
-.chips li{padding:9px 14px;border:1px solid var(--line);border-radius:999px;font-size:14px;color:var(--muted)}
-.chips li b{color:var(--text);font-weight:600}
-.legal{padding:24px 28px;border:1px solid var(--line);border-radius:20px;background:var(--card);
-margin-bottom:18px}
-.legal h3{margin:0 0 10px;font-size:21px}
-.legal h4{margin:20px 0 8px;font-size:14px;letter-spacing:.12em;color:var(--gold);text-transform:uppercase}
-.legal p{margin:0 0 12px;color:var(--muted)}
-.legal ul{margin:0 0 12px;padding-left:20px;color:var(--muted)}
-.legal li{margin-bottom:8px}
-.legal li b{color:var(--text)}
-.anchors{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0 0 26px;list-style:none}
-.anchors a{padding:9px 14px;border:1px solid var(--line);border-radius:999px;font-size:14px;
-color:var(--muted)}
-.anchors a:hover{border-color:rgba(255,217,138,.55);color:var(--text)}
-.kv{margin:0;padding:0;list-style:none}
-.kv li{display:flex;justify-content:space-between;gap:14px;padding:11px 0;font-size:15px;
-border-bottom:1px dashed rgba(255,255,255,.10);color:var(--muted)}
-.kv li:last-child{border:0}
-.kv li b{color:var(--text);font-weight:600}
-.faq{padding:18px 22px;border:1px solid var(--line);border-radius:18px;background:var(--card);
-margin-bottom:12px}
-.faq summary{cursor:pointer;font-weight:600;font-size:16px;list-style:none}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary:after{content:"+";float:right;color:var(--gold);font-weight:400}
-.faq[open] summary:after{content:"–"}
-.faq p{margin:12px 0 0;color:var(--muted);font-size:15px}
-.err{padding:76px 0 26px;text-align:center}
-.err .code{font-size:clamp(84px,18vw,164px);font-weight:700;line-height:1;letter-spacing:-.04em;
-background:linear-gradient(92deg,var(--gold),var(--gold2) 55%,var(--mint));
--webkit-background-clip:text;background-clip:text;color:transparent}
-.footline{margin-top:22px;display:flex;gap:16px;flex-wrap:wrap;font-size:13px}
-.footline a:hover{color:var(--text)}
-@keyframes rise{from{opacity:0;transform:translateY(18px) scale(.96)}to{opacity:1;transform:none}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}
-.reveal{opacity:1;transform:none}}
-</style>
-<link rel="stylesheet" href="assets/site-shell.css?v=20261128">
-<script defer src="assets/site-shell.js?v=20261128"></script>
-</head>
-<body>
-<a class="mw-skip-link" href="#main-content">К содержанию</a>
-<header class="mw-header">
-  <div class="mw-header__inner">
-    <a class="mw-brand" href="index.html" aria-label="MediaWerstak — на главную"><img src="assets/logo_small.png" width="40" height="40" alt=""><span>Media<span class="mw-brand__accent">Werstak</span></span></a>
-    <button class="mw-menu-toggle" type="button" aria-expanded="false" aria-controls="mw-primary-nav">Меню</button>
-    <nav class="mw-nav" id="mw-primary-nav" aria-label="Основная навигация">
-      <div class="mw-nav__links"><a href="index.html#product">Продукт</a><a href="index.html#solutions">Решения</a><a href="examples.html">Примеры</a><a href="download.html">Установка</a></div>
-      <div class="mw-nav__actions"><a href="contact.html">Обсудить запуск</a><a class="mw-nav__login" href="https://app.mediawerstak.com/">Войти</a></div>
-    </nav>
-  </div>
-</header>
-
-<div class="wrap topic-hero" id="main-content" tabindex="-1">
-<div class="crumb"><a href="index.html">Главная</a> · О проекте</div>
-<h1>О проекте</h1>
-<p class="tagline" style="text-align:left;margin-top:12px">Контент-завод: 10 тематик, 7 площадок, ежедневный выход</p></div>
-
-<section style="padding-top:26px"><div class="wrap two">
-<div class="panel reveal">
-<h4>Что такое MediaWerstak</h4>
-<p style="margin:0 0 16px">Контент-завод — сервис, в котором пользователь производит контент:
-ролики, карусели, посты, — и публикует их по расписанию во все свои площадки.
-Не разовые посты, а производство с планом, оформлением и графиком.</p>
-<p style="margin:0 0 16px;color:var(--muted)">Каналы, которые мы ведём сами (десять тематик ниже) —
-пример того, что умеет завод: на них система отлажена и работает каждый день.</p>
-<ul class="clean">
-<li><b>10 тематик</b> — наши каналы как пример работы завода</li>
-<li><b>7 площадок</b> — Telegram, TikTok, Instagram, YouTube, X, Pinterest, Facebook</li>
-<li><b>3 публикации в день</b> в каждой ветке</li>
-<li><b>Инструмент</b> — в планах личный кабинет: ролики, обработка видео, автопостинг, аккаунты</li>
-</ul>
-</div>
-<div class="panel reveal">
-<h4>Принципы</h4>
-<ul class="clean">
-<li><b>Свои материалы.</b> Иллюстрации генерируем сами, чужие лица и фильмы не берём.</li>
-<li><b>Источник под фактом.</b> Нет источника — нет публикации.</li>
-<li><b>Без кликбейта.</b> Заголовок не врёт о содержании.</li>
-<li><b>Регулярность важнее всплесков.</b> Лучше 3 поста каждый день, чем 20 за неделю и тишина.</li>
-</ul>
-<h4 style="margin-top:22px">Знаки бренда</h4>
-<div style="display:flex;gap:18px;flex-wrap:wrap;margin-top:8px">
-<div style="text-align:center">
-<img src="assets/logo.png" alt="монограмма MW" style="width:104px;height:104px;border-radius:26px;display:block">
-<span style="font-size:13px;color:var(--gold)">MW — главный знак</span></div>
-<div style="text-align:center">
-<img src="assets/workbench.png" alt="верстак" style="width:104px;height:104px;border-radius:26px;display:block">
-<span style="font-size:13px;color:var(--muted)">верстак — атрибутика</span></div></div>
-<p style="color:var(--muted);font-size:14px;margin:10px 0 0">Монограмма работает везде: аватар, шапки,
-вотермарка, сайт. Верстак — предметный знак оформления: им отмечаем разделы, обложки выпусков
-и отдельные акценты, но не подменяем им бренд.</p>
-</div></div></section>
-<footer><div class="wrap foot">
-<div style="display:flex;align-items:center;gap:14px">
-<img class="mw" src="assets/logo_small.png" width="54" height="54" alt="MediaWerstak">
-<div><b style="color:#F3F5F9">MediaWerstak</b> · CONTENT FACTORY<br>Not your feed · Не ваша лента</div></div>
-<div style="text-align:right"><a href="https://t.me/mediawerstak" target="_blank" rel="noopener">Telegram</a> · <a href="https://www.pinterest.com/mediawerstak" target="_blank" rel="noopener">Pinterest</a><br>
-<a href="https://link.mediawerstak.com" target="_blank" rel="noopener" style="color:var(--gold)">
-все площадки → link.mediawerstak.com</a></div>
-</div>
-<div class="wrap footline">
-<a href="catalog.html">Каталог направлений</a>
-<a href="solution.html">Что входит в решение</a>
-<a href="features.html">Все возможности</a>
-<a href="help.html">Инструкция пользователя</a>
-<a href="delivery.html">Доступ и оплата</a>
-<a href="legal.html">Условия и возврат</a>
-<a href="legal.html#privacy">Политика конфиденциальности</a>
-<a href="contact.html">Контакты</a>
-</div></footer>
-<script>
-(function(){var els=document.querySelectorAll('.reveal');
-if(!('IntersectionObserver'in window)){els.forEach(function(e){e.classList.add('in')});return}
-var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
-els.forEach(function(e){io.observe(e)});})();
-(function(){document.querySelectorAll('[data-copy]').forEach(function(b){
-var t=document.querySelector(b.getAttribute('data-copy'));if(!t)return;
-b.addEventListener('click',function(){
-var label=b.textContent;
-function done(){b.textContent='Скопировано';setTimeout(function(){b.textContent=label},1600)}
-function fallback(){var r=document.createRange();r.selectNodeContents(t);
-var s=window.getSelection();s.removeAllRanges();s.addRange(r);
-try{document.execCommand('copy');done()}catch(e){}}
-if(navigator.clipboard&&navigator.clipboard.writeText){
-navigator.clipboard.writeText(t.innerText).then(done,fallback)}else{fallback()}
-})});})();
-</script>
-</body></html>
-
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>О проекте MediaWerstak — студия и редакционные направления</title><meta name="description" content="Для чего создан MediaWerstak, как устроены редакционные направления, какие принципы действуют в проекте и куда обращаться по вопросам сотрудничества."><link rel="canonical" href="https://mediawerstak.com/about.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="MediaWerstak"><meta property="og:title" content="О проекте MediaWerstak — студия и редакционные направления"><meta property="og:description" content="Для чего создан MediaWerstak, как устроены редакционные направления, какие принципы действуют в проекте и куда обращаться по вопросам сотрудничества."><meta property="og:url" content="https://mediawerstak.com/about.html"><meta property="og:image" content="https://mediawerstak.com/assets/og.png"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0b101b">
+<link rel="icon" href="favicon.ico"><link rel="apple-touch-icon" href="assets/apple-touch-icon-180.png"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="assets/landing.css?v=20261128"><link rel="stylesheet" href="assets/information.css?v=20261128-info"><link rel="stylesheet" href="assets/discovery.css?v=20261128"><link rel="stylesheet" href="assets/infographic.css?v=20261128"><link rel="stylesheet" href="assets/site-shell.css?v=20261128-info">
+<script defer src="assets/site-shell.js?v=20261128-info"></script><script defer src="assets/landing.js?v=20261128"></script><script defer src="assets/support.js?v=20261128-info"></script><script defer src="assets/discovery.js?v=20261128"></script><script defer src="assets/infographic.js?v=20261128"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"MediaWerstak","url":"https://mediawerstak.com/","inLanguage":"ru"}</script>
+</head><body class="information-page"><a class="mw-skip-link" href="#main-content">К содержанию</a><header class="mw-header"><div class="mw-header__inner">
+<a class="mw-brand" href="index.html" aria-label="MediaWerstak — на главную"><img src="assets/logo_small.png" width="40" height="40" alt=""><span>Media<span class="mw-brand__accent">Werstak</span></span></a>
+<button class="mw-menu-toggle" type="button" aria-expanded="false" aria-controls="mw-primary-nav">Меню</button>
+<nav class="mw-nav" id="mw-primary-nav" aria-label="Основная навигация"><div class="mw-nav__links">
+<details class="mw-nav-group"><summary>Продукт</summary><div class="mw-nav-dropdown"><a href="index.html#product">Обзор продукта</a><a href="index.html#discovery">Хантер трендов</a><a href="cabinet.html">Рабочее пространство</a><a href="features.html">Все возможности</a><a href="integrations.html">MCP и интеграции</a><a href="compute.html">Модели и мощности</a></div></details>
+<a href="index.html#solutions">Решения</a><a href="examples.html">Примеры</a>
+<details class="mw-nav-group"><summary>Ресурсы</summary><div class="mw-nav-dropdown"><a href="knowledge.html">База знаний</a><a href="download.html">Установка</a><a href="help.html">Инструкция</a><a href="about.html">О проекте</a><a href="support.html">Поддержка</a></div></details>
+</div><div class="mw-nav__actions"><a href="support.html">Помощь</a><a class="mw-nav__login" href="https://app.mediawerstak.com/workspace/">Кабинет</a></div></nav></div></header><main id="main-content" tabindex="-1"><div class="container ip-container"><nav class="ip-breadcrumbs" aria-label="Путь к странице"><ol itemscope itemtype="https://schema.org/BreadcrumbList"><li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"><a href="index.html" itemprop="item"><span itemprop="name">Главная</span></a><meta itemprop="position" content="1"></li><li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"><a href="knowledge.html" itemprop="item"><span itemprop="name">База знаний</span></a><meta itemprop="position" content="2"></li><li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"><span itemprop="name" aria-current="page">О проекте</span><meta itemprop="position" content="3"></li></ol></nav><section class="ip-hero"><div><div class="eyebrow">О проекте</div>
+<h1>Зачем мы делаем MediaWerstak</h1><p class="intro">Чтобы следующий выпуск начинался с уже собранных материалов, настроенного голоса и понятного плана. MediaWerstak объединяет работу над роликами, каруселями и постами в одной студии.</p><div class="actions"><a class="button primary" href="examples.html">Посмотреть работы</a><a class="button" href="#contacts">Связаться с проектом</a></div></div>
+<figure class="ip-brand-figure"><img src="assets/logo_small.png" width="110" height="110" alt="Монограмма MW">
+<figcaption><strong>MediaWerstak</strong><span>Not your feed · Не ваша лента</span></figcaption></figure></section><section class="ip-section" id="editorial" aria-labelledby="editorial-title">
+<h2 id="editorial-title">Как выглядят проекты на верстаке</h2><p class="ip-intro">Публичные редакционные линии показывают два разных подхода к источникам и оформлению.</p><div class="ip-featured">
+<a class="ip-story" href="news.html"><img src="assets/preview/02_news_wildlife_bridge.jpg" width="360" height="200" loading="lazy" alt="">
+<div><span class="ip-label">Редакционная линия</span><h3>Хорошие новости</h3><p>У каждого события есть первоисточник. На странице редакции собраны её профили и примеры материалов.</p></div></a>
+<a class="ip-story" href="vitrina.html"><img src="assets/product/product-design.webp" width="360" height="200" loading="lazy" alt="">
+<div><span class="ip-label">Товарная линия</span><h3>Витрина</h3><p>Формат для предметных подборок. В публикации важны сам товар, цена на момент отбора и ссылка на предложение.</p></div></a></div><ul class="ip-links"><li><a href="catalog.html">Все редакционные направления</a></li><li><a href="cabinet.html">Посмотреть примеры публикаций</a></li></ul></section><section class="ip-section" id="principles" aria-labelledby="principles-title">
+<h2 id="principles-title">Редакционные принципы</h2><dl class="ip-exchanges"><div><dt>Свои материалы</dt><dd>Снимаем или создаём иллюстрации сами и используем материалы, на которые есть разрешение. Монограмма MW отмечает выпуски и каналы, а образ верстака используется в оформлении.</dd></div>
+<div><dt>Проверяемый источник</dt><dd>Оставляем ссылку на первоисточник под фактическим утверждением. Заголовок должен точно передавать то, что человек увидит в выпуске.</dd></div>
+<div><dt>Регулярный выпуск</dt><dd>Первоначальный редакционный план охватывал десять тематик, семь площадок и ориентир в три публикации в день на ветку. Для плана выбрали Telegram, TikTok, Instagram, YouTube, X, Pinterest и Facebook. Датированные примеры опубликованы в открытом кабинете.</dd></div></dl><ul class="ip-links"><li><a href="features.html">Возможности кабинета</a></li><li><a href="help.html#guide-publishing">Площадки и подготовка публикаций</a></li></ul></section><section class="ip-section" id="contacts" aria-labelledby="contacts-title">
+<h2 id="contacts-title">Кто отвечает за связь</h2><div class="ip-pair"><article><h3>Обсудить проект</h3><p>По вопросам запуска, сотрудничества и условий доступа напишите по контактному адресу MediaWerstak в Telegram.</p>
+<a class="ip-link" href="https://t.me/Brayan_jok">Написать @Brayan_jok</a></article>
+<article><h3>Следить за выпусками</h3><p>Обновления MediaWerstak выходят в канале проекта. Адреса профилей собраны на общей странице площадок.</p><ul class="ip-links"><li><a href="https://t.me/mediawerstak">Канал @mediawerstak</a></li><li><a href="https://link.mediawerstak.com/">Все площадки проекта</a></li></ul></article></div><ul class="ip-links"><li><a href="contact.html">Контакты</a></li><li><a href="delivery.html">Доступ и оплата</a></li><li><a href="legal.html">Условия и конфиденциальность</a></li></ul></section></div></main><footer class="mw-footer"><div class="mw-footer__inner"><div class="mw-footer__grid">
+<div><a class="mw-footer__brand" href="index.html"><img src="assets/logo_small.png" width="38" height="38" alt="">Media<span>Werstak</span></a><p>От поиска идеи до готового выпуска. Ваши материалы, инструменты и рабочий процесс.</p><a href="https://t.me/mediawerstak">Канал проекта</a></div>
+<div><h3>Продукт</h3><a href="cabinet.html">Рабочее пространство</a><a href="features.html">Все возможности</a><a href="integrations.html">MCP и интеграции</a><a href="compute.html">Модели и мощности</a><a href="examples.html">Примеры</a><a href="index.html#plans">Варианты работы</a></div>
+<div><h3>Знания и инструменты</h3><a href="knowledge.html">База знаний</a><a href="help.html">Инструкция</a><a href="download.html">Установка</a><a href="catalog.html">Каталог направлений</a><a href="channels.html">Каналы и публикации</a><a href="agent.html">Как устроен агент</a></div>
+<div><h3>Проект и помощь</h3><a href="about.html">О проекте</a><a href="support.html">Служба поддержки</a><a href="contact.html">Контакты и запуск</a><a href="delivery.html">Доступ и оплата</a><a href="solution.html">Что входит в решение</a><a href="https://link.mediawerstak.com/">Наши площадки</a></div>
+</div><div class="mw-footer__bottom"><span>© 2026 MediaWerstak · Not your feed</span><span><a href="legal.html">Условия</a> · <a href="legal.html#privacy">Конфиденциальность</a></span></div></div></footer><aside class="sound-dock" aria-label="Звук на сайте"><span class="sound-dock__label">Атмосфера</span><button type="button" data-music-toggle aria-pressed="false">Включить музыку</button><button type="button" data-narration-toggle aria-pressed="false">Рассказ · 30 с</button><label class="sound-volume"><span class="sr-only">Громкость музыки</span><input data-music-volume type="range" min="0" max="50" value="16" aria-label="Громкость музыки"></label><span class="sr-only" data-sound-status role="status"></span></aside><audio id="ambient-audio" src="assets/product/ambient.mp3" preload="none" loop></audio><audio id="narration-audio" src="assets/product/narration.mp3" preload="none"></audio></body></html>
