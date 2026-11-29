@@ -51,7 +51,7 @@ HOME = f'''
 <div class="container"><section class="hero" aria-labelledby="hero-title"><div class="hero-copy">
 <div class="eyebrow">Студия контента · MediaWerstak</div>
 <h1 id="hero-title"><span>Ваш контент.</span><span>Весь процесс.</span><span><em>Один верстак.</em></span></h1>
-<p>Находите тренды и перспективные ниши. Создавайте свои видео, рекламные креативы и выпуски — от первой идеи до готового материала.</p>
+<p>Начните с собственного замысла или найдите идею в трендах и референсах. Создавайте свои видео, рекламные креативы и выпуски с нуля.</p>
 <div class="actions"><a class="button primary" href="#product">{icon('play')}Посмотреть, как работает</a><a class="button" href="cabinet.html">Открыть кабинет</a></div>
 <div class="hero-note">{icon('check')}В браузере или на своём компьютере</div></div>
 <div class="hero-visual"><div class="workbench"><div class="wb-top"><strong>WERSTAK</strong><span>Тихое течение</span><span class="wb-dots" aria-hidden="true"><i></i><i></i><i></i></span></div>
